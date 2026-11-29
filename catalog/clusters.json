@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-28T13:10:06.815Z",
+  "generatedAt": "2026-11-29T13:28:55.297Z",
   "clusters": [
     {
       "id": "c-06b4f977",
@@ -65,10 +65,10 @@
     {
       "id": "c-21fac0d6",
       "label": "Fixtures",
-      "category": "ai",
-      "top": "yikart-aitoearn/editing-images",
+      "category": "engineering",
+      "top": "googleworkspace-cli/gws-chat",
       "alternatives": [
-        "googleworkspace-cli/gws-chat",
+        "yikart-aitoearn/editing-images",
         "jeffallan-claude-skills/django-storages-s3"
       ]
     },
@@ -95,11 +95,11 @@
     {
       "id": "c-282dc0cb",
       "label": "Skills",
-      "category": "engineering",
-      "top": "mattpocock-skills/codebase-design",
+      "category": "media",
+      "top": "jimliu-baoyu-skills/baoyu-url-to-markdown",
       "alternatives": [
-        "cherryhq-cherry-studio/gh-create-issue",
-        "wanshuiyin-auto-claude-code-research-in-sleep/embodiment-description"
+        "mattpocock-skills/codebase-design",
+        "mattpocock-skills/migrate-to-shoehorn"
       ]
     },
     {
@@ -139,7 +139,7 @@
       "top": "thedotmack-claude-mem/backup-setup",
       "alternatives": [
         "av-skills/agent-integration-testing",
-        "alexander-danilenko-cortex-claude-code-plugins/report-comment"
+        "github-awesome-copilot/acreadiness-policy"
       ]
     },
     {
@@ -218,8 +218,8 @@
       "category": "ai",
       "top": "jeffallan-claude-skills/atlassian-mcp",
       "alternatives": [
-        "orchestra-research-ai-research-skills/axolotl",
-        "mohitmishra786-low-level-dev-skills/dma-baremetal"
+        "phuryn-pm-skills/brainstorm-okrs",
+        "orchestra-research-ai-research-skills/axolotl"
       ]
     },
     {
@@ -235,11 +235,11 @@
     {
       "id": "c-8cc04060",
       "label": "Skills",
-      "category": "docs-productivity",
-      "top": "juliusbrussee-caveman/caveman-commit",
+      "category": "engineering",
+      "top": "obra-superpowers/requesting-code-review",
       "alternatives": [
-        "obra-superpowers/receiving-code-review",
-        "vercel-labs-agent-skills/writing-guidelines"
+        "juliusbrussee-caveman/caveman-commit",
+        "obra-superpowers/receiving-code-review"
       ]
     },
     {
@@ -335,11 +335,11 @@
     {
       "id": "c-b5beb96e",
       "label": "Skills",
-      "category": "engineering",
-      "top": "obra-superpowers/requesting-code-review",
+      "category": "marketing-growth",
+      "top": "yikart-aitoearn/crawling-social-media",
       "alternatives": [
-        "yikart-aitoearn/crawling-social-media",
-        "jimliu-baoyu-skills/baoyu-danger-x-to-markdown"
+        "jimliu-baoyu-skills/baoyu-danger-x-to-markdown",
+        "obra-superpowers/finishing-a-development-branch"
       ]
     },
     {
