@@ -1,86 +1,101 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-29T13:28:55.297Z",
+  "generatedAt": "2026-11-30T15:38:16.863Z",
   "totals": {
     "previous": 2082,
-    "current": 2082,
-    "added": [],
-    "removed": [],
+    "current": 2083,
+    "added": [
+      "cherryhq-cherry-studio/capture-ui",
+      "cherryhq-cherry-studio/gh-attach",
+      "mattpocock-skills/perfect-docs"
+    ],
+    "removed": [
+      "cherryhq-cherry-studio/faq-collector",
+      "cherryhq-cherry-studio/issue-reporter"
+    ],
     "changed": [
-      "elementalsouls-claude-bughunter/bug-bounty",
-      "elementalsouls-claude-bughunter/hunt-auth-bypass",
-      "google-labs-code-stitch-skills/extract-static-html",
-      "jeffallan-claude-skills/angular-architect",
-      "jeffallan-claude-skills/csharp-developer",
-      "jeffallan-claude-skills/dotnet-core-expert",
-      "jeffallan-claude-skills/embedded-systems",
-      "moonlight-lupin-agent-skills/briefs",
-      "moonlight-lupin-agent-skills/build",
-      "moonlight-lupin-agent-skills/debug",
-      "moonlight-lupin-agent-skills/grill",
-      "moonlight-lupin-agent-skills/orchestrator",
-      "moonlight-lupin-agent-skills/paired-agent-eval",
-      "moonlight-lupin-agent-skills/repo-context",
-      "moonlight-lupin-agent-skills/review-commit",
-      "moonlight-lupin-agent-skills/review-lessons",
-      "nvidia-skillspector/skill-inspector",
-      "othmanadi-planning-with-files/planning-with-files",
-      "othmanadi-planning-with-files/planning-with-files-ar",
-      "othmanadi-planning-with-files/planning-with-files-de",
-      "othmanadi-planning-with-files/planning-with-files-es",
-      "othmanadi-planning-with-files/planning-with-files-zh",
-      "othmanadi-planning-with-files/planning-with-files-zht",
-      "pbakaus-impeccable/impeccable",
-      "zenstory-ai-oh-story-claudecode/story",
-      "zenstory-ai-oh-story-claudecode/story-cover",
-      "zenstory-ai-oh-story-claudecode/story-deslop",
-      "zenstory-ai-oh-story-claudecode/story-import",
-      "zenstory-ai-oh-story-claudecode/story-long-analyze",
-      "zenstory-ai-oh-story-claudecode/story-long-scan",
-      "zenstory-ai-oh-story-claudecode/story-long-write",
-      "zenstory-ai-oh-story-claudecode/story-publish",
-      "zenstory-ai-oh-story-claudecode/story-review",
-      "zenstory-ai-oh-story-claudecode/story-setup",
-      "zenstory-ai-oh-story-claudecode/story-short-analyze",
-      "zenstory-ai-oh-story-claudecode/story-short-scan",
-      "zenstory-ai-oh-story-claudecode/story-short-write"
+      "alibaba-open-code-review/open-code-review",
+      "career-ops-hq-career-ops/career-ops",
+      "cherryhq-cherry-studio/cherry-electron-dev",
+      "cherryhq-cherry-studio/gh-create-issue",
+      "cherryhq-cherry-studio/gh-create-pr",
+      "elementalsouls-claude-bughunter/hunt-aspnet",
+      "emilkowalski-skills/gestures",
+      "emilkowalski-skills/pick-ui-library",
+      "heygen-com-hyperframes/hyperframes-cli",
+      "konglong87-superpm/pm-brainstorm",
+      "konglong87-superpm/pm-clarify",
+      "konglong87-superpm/pm-competitor",
+      "konglong87-superpm/pm-deep-talk",
+      "konglong87-superpm/pm-demand",
+      "konglong87-superpm/pm-interview",
+      "konglong87-superpm/pm-journey",
+      "konglong87-superpm/pm-market",
+      "konglong87-superpm/pm-mvp",
+      "konglong87-superpm/pm-pool",
+      "konglong87-superpm/pm-priority",
+      "konglong87-superpm/prompt-pe",
+      "kyleking/textual",
+      "ljagiello-ctf-skills/ctf-forensics",
+      "ljagiello-ctf-skills/ctf-malware",
+      "ljagiello-ctf-skills/ctf-misc",
+      "ljagiello-ctf-skills/ctf-web",
+      "mattpocock-skills/to-tickets",
+      "michael-denyer-pstack-claude/babysit",
+      "morluto-rea/reverse-engineer-anything",
+      "remotion-dev-skills/remotion-best-practices",
+      "remotion-dev-skills/remotion-captions",
+      "remotion-dev-skills/remotion-create",
+      "remotion-dev-skills/remotion-docs",
+      "remotion-dev-skills/remotion-elements",
+      "remotion-dev-skills/remotion-interactivity",
+      "remotion-dev-skills/remotion-license",
+      "remotion-dev-skills/remotion-maps",
+      "remotion-dev-skills/remotion-markup",
+      "remotion-dev-skills/remotion-multimedia",
+      "remotion-dev-skills/remotion-render",
+      "remotion-dev-skills/remotion-saas",
+      "remotion-dev-skills/remotion-studio",
+      "remotion-dev-skills/remotion-upgrade",
+      "santifer-career-ops/career-ops",
+      "thedotmack-claude-mem/community-sweep"
     ]
   },
   "sources": [
     {
       "source": "agentskills",
       "candidates": 100,
-      "fetchedAt": "2026-11-29T13:28:55.297Z"
+      "fetchedAt": "2026-11-30T15:38:16.863Z"
     },
     {
       "source": "github:agent-skills",
       "candidates": 513,
-      "fetchedAt": "2026-11-29T13:28:55.297Z"
+      "fetchedAt": "2026-11-30T15:38:16.863Z"
     },
     {
       "source": "github:ai-agent-skills",
       "candidates": 353,
-      "fetchedAt": "2026-11-29T13:28:55.297Z"
+      "fetchedAt": "2026-11-30T15:38:16.863Z"
     },
     {
       "source": "github:claude-code-skills",
       "candidates": 424,
-      "fetchedAt": "2026-11-29T13:28:55.297Z"
+      "fetchedAt": "2026-11-30T15:38:16.863Z"
     },
     {
       "source": "github:claude-skills",
       "candidates": 427,
-      "fetchedAt": "2026-11-29T13:28:55.297Z"
+      "fetchedAt": "2026-11-30T15:38:16.863Z"
     },
     {
       "source": "github:opencode-skills",
       "candidates": 360,
-      "fetchedAt": "2026-11-29T13:28:55.297Z"
+      "fetchedAt": "2026-11-30T15:38:16.863Z"
     },
     {
       "source": "seeds",
-      "candidates": 838,
-      "fetchedAt": "2026-11-29T13:28:55.297Z",
+      "candidates": 839,
+      "fetchedAt": "2026-11-30T15:38:16.863Z",
       "warnings": [
         "PleasePrompto/notebooklm-skill: archived"
       ]
@@ -89,5 +104,9 @@
   "gaps": [
     "source seeds: PleasePrompto/notebooklm-skill: archived"
   ],
-  "reviewQueue": []
+  "reviewQueue": [
+    "cherryhq-cherry-studio/capture-ui",
+    "mattpocock-skills/perfect-docs",
+    "cherryhq-cherry-studio/gh-attach"
+  ]
 }
