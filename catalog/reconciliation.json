@@ -1,112 +1,160 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-30T15:38:16.863Z",
+  "generatedAt": "2026-12-01T22:47:28.697Z",
   "totals": {
-    "previous": 2082,
-    "current": 2083,
+    "previous": 2083,
+    "current": 2103,
     "added": [
-      "cherryhq-cherry-studio/capture-ui",
-      "cherryhq-cherry-studio/gh-attach",
-      "mattpocock-skills/perfect-docs"
+      "cherryhq-cherry-studio/verification",
+      "garrytan-gstack/autoplan",
+      "garrytan-gstack/benchmark",
+      "garrytan-gstack/benchmark-models",
+      "garrytan-gstack/build-check",
+      "garrytan-gstack/canary",
+      "garrytan-gstack/captain",
+      "garrytan-gstack/careful",
+      "garrytan-gstack/codex",
+      "garrytan-gstack/context-restore",
+      "garrytan-gstack/context-save",
+      "garrytan-gstack/design-consultation",
+      "garrytan-gstack/design-html",
+      "garrytan-gstack/design-motion",
+      "garrytan-gstack/design-review",
+      "garrytan-gstack/design-shotgun",
+      "garrytan-gstack/deslop-shared-libs",
+      "garrytan-gstack/devex-review",
+      "garrytan-gstack/gstack",
+      "garrytan-gstack/hackernews-frontpage",
+      "morluto-rea/rea-bug-fix",
+      "paperclipai-paperclip/create-connector"
     ],
     "removed": [
-      "cherryhq-cherry-studio/faq-collector",
-      "cherryhq-cherry-studio/issue-reporter"
+      "cherryhq-cherry-studio/capture-ui",
+      "paperclipai-paperclip/maintain-storybook"
     ],
     "changed": [
-      "alibaba-open-code-review/open-code-review",
+      "agricidaniel-claude-seo/seo-agentic",
+      "agricidaniel-claude-seo/seo-ahrefs",
+      "agricidaniel-claude-seo/seo-audit",
+      "agricidaniel-claude-seo/seo-backlinks",
+      "agricidaniel-claude-seo/seo-bing",
+      "agricidaniel-claude-seo/seo-cluster",
+      "agricidaniel-claude-seo/seo-competitor-pages",
+      "agricidaniel-claude-seo/seo-content",
+      "agricidaniel-claude-seo/seo-dataforseo",
+      "agricidaniel-claude-seo/seo-firecrawl",
+      "agricidaniel-claude-seo/seo-image-gen",
+      "agricidaniel-claude-seo/seo-matomo",
+      "agricidaniel-claude-seo/seo-posthog",
+      "agricidaniel-claude-seo/seo-profound",
+      "agricidaniel-claude-seo/seo-seranking",
+      "agricidaniel-claude-seo/seo-shopify",
+      "agricidaniel-claude-seo/seo-unlighthouse",
+      "antvis/infographic-creation",
       "career-ops-hq-career-ops/career-ops",
       "cherryhq-cherry-studio/cherry-electron-dev",
+      "cherryhq-cherry-studio/gh-attach",
       "cherryhq-cherry-studio/gh-create-issue",
       "cherryhq-cherry-studio/gh-create-pr",
-      "elementalsouls-claude-bughunter/hunt-aspnet",
-      "emilkowalski-skills/gestures",
-      "emilkowalski-skills/pick-ui-library",
-      "heygen-com-hyperframes/hyperframes-cli",
-      "konglong87-superpm/pm-brainstorm",
-      "konglong87-superpm/pm-clarify",
+      "cherryhq-cherry-studio/gh-pr-review",
+      "coreyhaines31-marketingskills/conversion-tracking",
+      "designed-by-ai-skills/design-mobile-apps",
+      "expo-skills/eas-simulator",
+      "expo-skills/expo-examples",
+      "github-awesome-copilot/agent-owasp-compliance",
+      "google-labs-code-stitch-skills/manage-design-system",
+      "google-labs-code-stitch-skills/stitch-loop",
+      "heygen-com-hyperframes/cut-the-curve",
+      "heygen-com-hyperframes/media-use",
+      "jeffallan-claude-skills/angular-architect",
       "konglong87-superpm/pm-competitor",
       "konglong87-superpm/pm-deep-talk",
-      "konglong87-superpm/pm-demand",
-      "konglong87-superpm/pm-interview",
-      "konglong87-superpm/pm-journey",
-      "konglong87-superpm/pm-market",
-      "konglong87-superpm/pm-mvp",
-      "konglong87-superpm/pm-pool",
-      "konglong87-superpm/pm-priority",
-      "konglong87-superpm/prompt-pe",
-      "kyleking/textual",
-      "ljagiello-ctf-skills/ctf-forensics",
-      "ljagiello-ctf-skills/ctf-malware",
-      "ljagiello-ctf-skills/ctf-misc",
-      "ljagiello-ctf-skills/ctf-web",
-      "mattpocock-skills/to-tickets",
-      "michael-denyer-pstack-claude/babysit",
-      "morluto-rea/reverse-engineer-anything",
-      "remotion-dev-skills/remotion-best-practices",
-      "remotion-dev-skills/remotion-captions",
-      "remotion-dev-skills/remotion-create",
-      "remotion-dev-skills/remotion-docs",
-      "remotion-dev-skills/remotion-elements",
-      "remotion-dev-skills/remotion-interactivity",
-      "remotion-dev-skills/remotion-license",
-      "remotion-dev-skills/remotion-maps",
-      "remotion-dev-skills/remotion-markup",
-      "remotion-dev-skills/remotion-multimedia",
-      "remotion-dev-skills/remotion-render",
-      "remotion-dev-skills/remotion-saas",
-      "remotion-dev-skills/remotion-studio",
-      "remotion-dev-skills/remotion-upgrade",
+      "laravel-boost/deploying-to-cloud",
+      "mattpocock-skills/implement",
+      "microsoft-azure-skills/azure-ai",
+      "microsoft-azure-skills/azure-app-onboard",
+      "microsoft-azure-skills/azure-app-onboard-prereq",
+      "morluto-rea/rea-ci-tests-audit",
+      "morluto-rea/rea-tool-design",
+      "neondatabase-agent-skills/neon",
+      "pbakaus-impeccable/impeccable",
+      "prisma-skills/prisma-postgres-setup",
       "santifer-career-ops/career-ops",
-      "thedotmack-claude-mem/community-sweep"
+      "sickn33-antigravity-awesome-skills/database-design",
+      "sickn33/fastapi-pro",
+      "thedotmack-claude-mem/community-sweep",
+      "vercel-labs-agent-browser/core",
+      "zenstory-ai-drama-skills/short-drama",
+      "zenstory-ai-drama-skills/short-drama-edit",
+      "zenstory-ai-drama-skills/short-drama-video-prompts",
+      "zenstory-ai-drama-skills/short-drama-write"
     ]
   },
   "sources": [
     {
       "source": "agentskills",
       "candidates": 100,
-      "fetchedAt": "2026-11-30T15:38:16.863Z"
+      "fetchedAt": "2026-12-01T22:47:28.697Z"
     },
     {
       "source": "github:agent-skills",
-      "candidates": 513,
-      "fetchedAt": "2026-11-30T15:38:16.863Z"
+      "candidates": 533,
+      "fetchedAt": "2026-12-01T22:47:28.697Z"
     },
     {
       "source": "github:ai-agent-skills",
       "candidates": 353,
-      "fetchedAt": "2026-11-30T15:38:16.863Z"
+      "fetchedAt": "2026-12-01T22:47:28.697Z"
     },
     {
       "source": "github:claude-code-skills",
       "candidates": 424,
-      "fetchedAt": "2026-11-30T15:38:16.863Z"
+      "fetchedAt": "2026-12-01T22:47:28.697Z"
     },
     {
       "source": "github:claude-skills",
       "candidates": 427,
-      "fetchedAt": "2026-11-30T15:38:16.863Z"
+      "fetchedAt": "2026-12-01T22:47:28.697Z"
     },
     {
       "source": "github:opencode-skills",
       "candidates": 360,
-      "fetchedAt": "2026-11-30T15:38:16.863Z"
+      "fetchedAt": "2026-12-01T22:47:28.697Z"
     },
     {
       "source": "seeds",
-      "candidates": 839,
-      "fetchedAt": "2026-11-30T15:38:16.863Z",
+      "candidates": 819,
+      "fetchedAt": "2026-12-01T22:47:28.697Z",
       "warnings": [
-        "PleasePrompto/notebooklm-skill: archived"
+        "PleasePrompto/notebooklm-skill: archived",
+        "wanshuiyin/Auto-claude-code-research-in-sleep: fetch failed"
       ]
     }
   ],
   "gaps": [
-    "source seeds: PleasePrompto/notebooklm-skill: archived"
+    "source seeds: PleasePrompto/notebooklm-skill: archived",
+    "source seeds: wanshuiyin/Auto-claude-code-research-in-sleep: fetch failed"
   ],
   "reviewQueue": [
-    "cherryhq-cherry-studio/capture-ui",
-    "mattpocock-skills/perfect-docs",
-    "cherryhq-cherry-studio/gh-attach"
+    "garrytan-gstack/hackernews-frontpage",
+    "morluto-rea/rea-bug-fix",
+    "garrytan-gstack/benchmark-models",
+    "garrytan-gstack/build-check",
+    "garrytan-gstack/captain",
+    "garrytan-gstack/context-save",
+    "garrytan-gstack/autoplan",
+    "garrytan-gstack/codex",
+    "garrytan-gstack/context-restore",
+    "garrytan-gstack/design-motion",
+    "garrytan-gstack/design-shotgun",
+    "garrytan-gstack/canary",
+    "paperclipai-paperclip/create-connector",
+    "garrytan-gstack/design-html",
+    "garrytan-gstack/deslop-shared-libs",
+    "cherryhq-cherry-studio/verification",
+    "garrytan-gstack/design-review",
+    "garrytan-gstack/devex-review",
+    "garrytan-gstack/design-consultation",
+    "garrytan-gstack/benchmark"
   ]
 }
