@@ -1,109 +1,94 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-04T05:20:16.826Z",
+  "generatedAt": "2026-12-05T13:28:32.381Z",
   "totals": {
-    "previous": 2115,
+    "previous": 2119,
     "current": 2119,
     "added": [
-      "divisionseven-opencode-mesh/opencode-mesh",
-      "expo-skills/expo-overview",
-      "github-awesome-copilot/awesome-copilot-plugin-review",
-      "google-elephant-goldfish-model/egm-in-chat",
-      "morluto-rea/rea-artifact-format",
-      "vercel-labs-agent-browser/poppy"
+      "garrytan-gstack/ci-audit"
     ],
     "removed": [
-      "expo-skills/expo-skill-eval",
-      "github-awesome-copilot/anti-ui-slop"
+      "garrytan-gstack/devex-review"
     ],
     "changed": [
-      "addyosmani-agent-skills/browser-testing-with-devtools",
-      "addyosmani-agent-skills/code-review-and-quality",
-      "addyosmani-agent-skills/context-engineering",
-      "addyosmani-agent-skills/debugging-and-error-recovery",
-      "addyosmani-agent-skills/documentation-and-adrs",
-      "addyosmani-agent-skills/git-workflow-and-versioning",
-      "addyosmani-agent-skills/performance-optimization",
-      "epicenterhq/tauri",
-      "expo-skills/eas-simulator",
-      "garrytan-gstack/autoplan",
-      "garrytan-gstack/captain",
-      "garrytan-gstack/design-consultation",
-      "garrytan-gstack/design-review",
-      "garrytan-gstack/design-shotgun",
-      "github-awesome-copilot/code-review",
-      "google-elephant-goldfish-model/egm-bootstrap",
-      "google-elephant-goldfish-model/egm-brainstorm",
-      "google-elephant-goldfish-model/egm-draft",
-      "google-elephant-goldfish-model/egm-drift-report",
-      "google-elephant-goldfish-model/egm-lite",
-      "google-elephant-goldfish-model/egm-resolve",
-      "google-elephant-goldfish-model/egm-review",
-      "google-elephant-goldfish-model/egm-review-loop",
-      "google-labs-code-stitch-skills/design-md",
-      "google-labs-code-stitch-skills/generate-design",
-      "google-labs-code-stitch-skills/manage-design-system",
-      "google-labs-code-stitch-skills/react-components",
-      "google-labs-code-stitch-skills/react-native",
-      "google-labs-code-stitch-skills/react-vite-dashboard",
-      "google-labs-code-stitch-skills/remotion",
-      "google-labs-code-stitch-skills/stitch-loop",
-      "konraddzbik-architecture-diagram-skill/architecture-diagram",
-      "larksuite-cli/lark-apps",
-      "mattpocock-skills/code-review",
+      "anthropics-skills/claude-api",
+      "cherryhq-cherry-studio/gh-pr-review",
+      "elementalsouls-claude-bughunter/hunt-auth-bypass",
+      "garrytan-gstack/context-restore",
+      "garrytan-gstack/context-save",
+      "mattpocock-skills/ask-matt",
+      "mattpocock-skills/domain-modeling",
+      "mattpocock-skills/grilling",
+      "mattpocock-skills/handoff",
+      "mattpocock-skills/implement",
       "mattpocock-skills/implement-spec",
+      "mattpocock-skills/improve-codebase-architecture",
+      "mattpocock-skills/prototype",
+      "mattpocock-skills/retro",
       "mattpocock-skills/setup-matt-pocock-skills",
-      "michael-denyer-pstack-claude/blast-radius",
-      "michael-denyer-pstack-claude/fix-ci",
-      "michael-denyer-pstack-claude/get-pr-comments",
+      "mattpocock-skills/wayfinder",
+      "michael-denyer-pstack-claude/benchmark-checklist",
+      "michael-denyer-pstack-claude/figure-it-out",
       "morluto-rea/reverse-engineer-anything",
-      "othmanadi-planning-with-files/planning-with-files",
-      "othmanadi-planning-with-files/planning-with-files-ar",
-      "othmanadi-planning-with-files/planning-with-files-de",
-      "othmanadi-planning-with-files/planning-with-files-es",
-      "othmanadi-planning-with-files/planning-with-files-zh",
-      "othmanadi-planning-with-files/planning-with-files-zht",
-      "shadcn-ui/shadcn",
-      "solana-foundation-solana-dev-skill/solana-dev",
-      "thedotmack-claude-mem/mem-setup",
-      "vercel-labs-agent-browser/core"
+      "neondatabase-agent-skills/neon-postgres",
+      "nextlevelbuilder-ui-ux-pro-max-skill/ui-ux-pro-max",
+      "nextlevelbuilder/ui-ux-pro-max",
+      "paperclipai-paperclip/company-creator",
+      "paperclipai-paperclip/fix-slow-queries",
+      "rebelytics-one-skill-to-rule-them-all/task-observer",
+      "stablyai-orca/orca-chat-visuals",
+      "taxueseek-plugin-fast-adapt/adapt",
+      "taxueseek-plugin-fast-adapt/review",
+      "topoteretes-cognee/cognee-community",
+      "topoteretes-cognee/cognee-integrations",
+      "topoteretes-cognee/cognee-performance",
+      "topoteretes-cognee/cognee-permissions",
+      "topoteretes-cognee/cognee-recall",
+      "topoteretes-cognee/docstring-author",
+      "topoteretes-cognee/docstring-critic",
+      "vercel-labs-agent-browser/poppy",
+      "zenstory-ai-oh-story-claudecode/story-cover",
+      "zenstory-ai-oh-story-claudecode/story-long-analyze",
+      "zenstory-ai-oh-story-claudecode/story-setup",
+      "zenstory-ai-oh-story-claudecode/story-short-analyze",
+      "zenstory-ai-oh-story-claudecode/story-short-write"
     ]
   },
   "sources": [
     {
       "source": "agentskills",
       "candidates": 100,
-      "fetchedAt": "2026-12-04T05:20:16.826Z"
+      "fetchedAt": "2026-12-05T13:28:32.381Z"
     },
     {
       "source": "github:agent-skills",
       "candidates": 534,
-      "fetchedAt": "2026-12-04T05:20:16.826Z"
+      "fetchedAt": "2026-12-05T13:28:32.381Z"
     },
     {
       "source": "github:ai-agent-skills",
       "candidates": 353,
-      "fetchedAt": "2026-12-04T05:20:16.826Z"
+      "fetchedAt": "2026-12-05T13:28:32.381Z"
     },
     {
       "source": "github:claude-code-skills",
-      "candidates": 424,
-      "fetchedAt": "2026-12-04T05:20:16.826Z"
+      "candidates": 429,
+      "fetchedAt": "2026-12-05T13:28:32.381Z"
     },
     {
       "source": "github:claude-skills",
       "candidates": 440,
-      "fetchedAt": "2026-12-04T05:20:16.826Z"
+      "fetchedAt": "2026-12-05T13:28:32.381Z"
     },
     {
       "source": "github:opencode-skills",
       "candidates": 361,
-      "fetchedAt": "2026-12-04T05:20:16.826Z"
+      "fetchedAt": "2026-12-05T13:28:32.381Z"
     },
     {
       "source": "seeds",
       "candidates": 845,
-      "fetchedAt": "2026-12-04T05:20:16.826Z",
+      "fetchedAt": "2026-12-05T13:28:32.381Z",
       "warnings": [
         "PleasePrompto/notebooklm-skill: archived"
       ]
@@ -113,11 +98,6 @@
     "source seeds: PleasePrompto/notebooklm-skill: archived"
   ],
   "reviewQueue": [
-    "vercel-labs-agent-browser/poppy",
-    "google-elephant-goldfish-model/egm-in-chat",
-    "morluto-rea/rea-artifact-format",
-    "github-awesome-copilot/awesome-copilot-plugin-review",
-    "expo-skills/expo-overview",
-    "divisionseven-opencode-mesh/opencode-mesh"
+    "garrytan-gstack/ci-audit"
   ]
 }
