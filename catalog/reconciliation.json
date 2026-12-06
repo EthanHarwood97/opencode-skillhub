@@ -1,94 +1,77 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-05T13:28:32.381Z",
+  "generatedAt": "2026-12-06T13:39:31.659Z",
   "totals": {
     "previous": 2119,
     "current": 2119,
-    "added": [
-      "garrytan-gstack/ci-audit"
-    ],
-    "removed": [
-      "garrytan-gstack/devex-review"
-    ],
+    "added": [],
+    "removed": [],
     "changed": [
-      "anthropics-skills/claude-api",
-      "cherryhq-cherry-studio/gh-pr-review",
-      "elementalsouls-claude-bughunter/hunt-auth-bypass",
       "garrytan-gstack/context-restore",
       "garrytan-gstack/context-save",
-      "mattpocock-skills/ask-matt",
-      "mattpocock-skills/domain-modeling",
-      "mattpocock-skills/grilling",
-      "mattpocock-skills/handoff",
-      "mattpocock-skills/implement",
-      "mattpocock-skills/implement-spec",
-      "mattpocock-skills/improve-codebase-architecture",
-      "mattpocock-skills/prototype",
-      "mattpocock-skills/retro",
-      "mattpocock-skills/setup-matt-pocock-skills",
-      "mattpocock-skills/wayfinder",
-      "michael-denyer-pstack-claude/benchmark-checklist",
-      "michael-denyer-pstack-claude/figure-it-out",
+      "google-labs-code-stitch-skills/code-to-design",
+      "google-labs-code-stitch-skills/design-md",
+      "google-labs-code-stitch-skills/generate-design",
+      "google-labs-code-stitch-skills/manage-design-system",
+      "google-labs-code-stitch-skills/react-components",
+      "google-labs-code-stitch-skills/react-native",
+      "google-labs-code-stitch-skills/react-vite-dashboard",
+      "google-labs-code-stitch-skills/remotion",
+      "google-labs-code-stitch-skills/stitch-loop",
+      "google-labs-code-stitch-skills/upload-to-stitch",
+      "jeffallan-claude-skills/atlassian-mcp",
+      "jeffallan-claude-skills/cpp-pro",
+      "jeffallan-claude-skills/csharp-developer",
+      "jeffallan-claude-skills/django-expert",
+      "jeffallan-claude-skills/django-storages-s3",
+      "jeffallan-claude-skills/dotnet-core-expert",
+      "jeffallan-claude-skills/fastapi-expert",
       "morluto-rea/reverse-engineer-anything",
-      "neondatabase-agent-skills/neon-postgres",
-      "nextlevelbuilder-ui-ux-pro-max-skill/ui-ux-pro-max",
-      "nextlevelbuilder/ui-ux-pro-max",
-      "paperclipai-paperclip/company-creator",
-      "paperclipai-paperclip/fix-slow-queries",
-      "rebelytics-one-skill-to-rule-them-all/task-observer",
-      "stablyai-orca/orca-chat-visuals",
-      "taxueseek-plugin-fast-adapt/adapt",
-      "taxueseek-plugin-fast-adapt/review",
-      "topoteretes-cognee/cognee-community",
-      "topoteretes-cognee/cognee-integrations",
-      "topoteretes-cognee/cognee-performance",
-      "topoteretes-cognee/cognee-permissions",
-      "topoteretes-cognee/cognee-recall",
-      "topoteretes-cognee/docstring-author",
-      "topoteretes-cognee/docstring-critic",
-      "vercel-labs-agent-browser/poppy",
-      "zenstory-ai-oh-story-claudecode/story-cover",
-      "zenstory-ai-oh-story-claudecode/story-long-analyze",
-      "zenstory-ai-oh-story-claudecode/story-setup",
-      "zenstory-ai-oh-story-claudecode/story-short-analyze",
-      "zenstory-ai-oh-story-claudecode/story-short-write"
+      "othmanadi-planning-with-files/planning-with-files",
+      "othmanadi-planning-with-files/planning-with-files-ar",
+      "othmanadi-planning-with-files/planning-with-files-de",
+      "othmanadi-planning-with-files/planning-with-files-es",
+      "othmanadi-planning-with-files/planning-with-files-zh",
+      "othmanadi-planning-with-files/planning-with-files-zht",
+      "sickn33-antigravity-awesome-skills/product-manager",
+      "tt-a1i-archify/archify-pr"
     ]
   },
   "sources": [
     {
       "source": "agentskills",
       "candidates": 100,
-      "fetchedAt": "2026-12-05T13:28:32.381Z"
+      "fetchedAt": "2026-12-06T13:39:31.659Z"
     },
     {
       "source": "github:agent-skills",
       "candidates": 534,
-      "fetchedAt": "2026-12-05T13:28:32.381Z"
+      "fetchedAt": "2026-12-06T13:39:31.659Z"
     },
     {
       "source": "github:ai-agent-skills",
       "candidates": 353,
-      "fetchedAt": "2026-12-05T13:28:32.381Z"
+      "fetchedAt": "2026-12-06T13:39:31.659Z"
     },
     {
       "source": "github:claude-code-skills",
       "candidates": 429,
-      "fetchedAt": "2026-12-05T13:28:32.381Z"
+      "fetchedAt": "2026-12-06T13:39:31.659Z"
     },
     {
       "source": "github:claude-skills",
       "candidates": 440,
-      "fetchedAt": "2026-12-05T13:28:32.381Z"
+      "fetchedAt": "2026-12-06T13:39:31.659Z"
     },
     {
       "source": "github:opencode-skills",
       "candidates": 361,
-      "fetchedAt": "2026-12-05T13:28:32.381Z"
+      "fetchedAt": "2026-12-06T13:39:31.659Z"
     },
     {
       "source": "seeds",
       "candidates": 845,
-      "fetchedAt": "2026-12-05T13:28:32.381Z",
+      "fetchedAt": "2026-12-06T13:39:31.659Z",
       "warnings": [
         "PleasePrompto/notebooklm-skill: archived"
       ]
@@ -97,7 +80,5 @@
   "gaps": [
     "source seeds: PleasePrompto/notebooklm-skill: archived"
   ],
-  "reviewQueue": [
-    "garrytan-gstack/ci-audit"
-  ]
+  "reviewQueue": []
 }
