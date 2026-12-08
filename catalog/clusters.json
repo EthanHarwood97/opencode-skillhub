@@ -1,15 +1,15 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-07T15:37:20.310Z",
+  "generatedAt": "2026-12-08T15:38:51.253Z",
   "clusters": [
     {
       "id": "c-09299cd0",
       "label": "Skills",
       "category": "engineering",
-      "top": "jeffallan-claude-skills/csharp-developer",
+      "top": "obra-superpowers/requesting-code-review",
       "alternatives": [
-        "juliusbrussee-caveman/caveman-review",
-        "nexu-io-open-design/clinical-case-report"
+        "obra-superpowers/receiving-code-review",
+        "juliusbrussee-caveman/caveman-review"
       ]
     },
     {
@@ -18,48 +18,28 @@
       "category": "infrastructure-devops",
       "top": "hashicorp-agent-skills/terraform-style-guide",
       "alternatives": [
-        "cherryhq-cherry-studio/cherry-assistant-guide",
-        "parcadei-continuous-claude-v3/ast-grep-find"
+        "hashicorp-agent-skills/terraform-policy",
+        "shanraisshan-claude-code-best-practice/weather-fetcher"
       ]
     },
     {
       "id": "c-17a93256",
       "label": "Skills",
-      "category": "infrastructure-devops",
-      "top": "mohitmishra786-low-level-dev-skills/io-uring",
-      "alternatives": [
-        "wshobson-agents/parallel-debugging",
-        "zenstory-ai-oh-story-claudecode/browser-cdp"
-      ]
-    },
-    {
-      "id": "c-20141485",
-      "label": "Ecommerce",
-      "category": "engineering",
-      "top": "nexscope-ai-ecommerce-skills/brand-protection-amazon",
-      "alternatives": [
-        "nexscope-ai-ecommerce-skills/brand-protection-ebay",
-        "nexscope-ai-ecommerce-skills/brand-protection-shopify"
-      ]
-    },
-    {
-      "id": "c-22f947ee",
-      "label": "Skills",
       "category": "ai",
-      "top": "yikart-aitoearn/analyzing-videos",
+      "top": "parcadei-continuous-claude-v3/agentica-prompts",
       "alternatives": [
-        "yikart-aitoearn/composing-videos",
-        "yikart-aitoearn/extracting-thumbnails"
+        "charlieviettq-awesome-agent-skill/algo-ad-bidding",
+        "charlieviettq-awesome-agent-skill/algo-ad-budget"
       ]
     },
     {
       "id": "c-2383d727",
       "label": "Ecommerce",
-      "category": "data",
-      "top": "browser-act-skills/amazon-bestseller-listing",
+      "category": "engineering",
+      "top": "nexscope-ai-ecommerce-skills/brand-protection-amazon",
       "alternatives": [
-        "browser-act-skills/amazon-competitor-analyzer",
-        "101-skills-superpowers/ai-product-photography"
+        "browser-act-skills/amazon-bestseller-listing",
+        "browser-act-skills/amazon-competitor-analyzer"
       ]
     },
     {
@@ -68,158 +48,148 @@
       "category": "integrations",
       "top": "googleworkspace-cli/gws-drive-upload",
       "alternatives": [
-        "alchaincyf-huashu-skills/huashu-info-search",
-        "alchaincyf-huashu-skills/huashu-material-search"
+        "browser-act-skills/airbnb-search-listing",
+        "101-skills-superpowers/ai-product-photography"
       ]
     },
     {
       "id": "c-271c4170",
       "label": "Skills",
-      "category": "education",
-      "top": "github-awesome-copilot/add-educational-comments",
+      "category": "design-ui",
+      "top": "sickn33-agentic-awesome-skills/ui-states",
       "alternatives": [
-        "google-labs-code-stitch-skills/enhance-prompt",
-        "jakeschincariol-replica-skill/replica-design"
+        "sickn33-antigravity-awesome-skills/ui-states",
+        "github-awesome-copilot/add-educational-comments"
       ]
     },
     {
       "id": "c-279351c9",
       "label": "Skills",
-      "category": "docs-productivity",
-      "top": "juliusbrussee-caveman/caveman-manage",
+      "category": "data",
+      "top": "phuryn-pm-skills/sql-queries",
       "alternatives": [
-        "yikart-aitoearn/caveman",
-        "jeffallan-claude-skills/embedded-systems"
+        "mohitmishra786-low-level-dev-skills/adc-dac-baremetal",
+        "mohitmishra786-low-level-dev-skills/af-xdp"
       ]
     },
     {
-      "id": "c-2c6008a5",
-      "label": "Skills",
+      "id": "c-29a7937b",
+      "label": "Fixtures",
       "category": "integrations",
-      "top": "larksuite-cli/lark-workflow-meeting-summary",
+      "top": "larksuite-cli/lark-markdown",
       "alternatives": [
-        "larksuite-cli/lark-workflow-standup-report",
-        "shanraisshan-claude-code-best-practice/time-fetcher"
+        "alchaincyf-huashu-skills/huashu-md-to-pdf",
+        "alchaincyf-huashu-skills/huashu-prompt-save"
       ]
     },
     {
-      "id": "c-2ef26e02",
+      "id": "c-365fa76b",
       "label": "Skills",
-      "category": "engineering",
-      "top": "thedotmack-claude-mem/mem-setup",
+      "category": "media",
+      "top": "remotion-dev-skills/remotion-elements",
       "alternatives": [
-        "mattpocock-skills/to-tickets",
-        "a5c-ai-babysitter/babysit-babysitter-issues"
-      ]
-    },
-    {
-      "id": "c-3b006876",
-      "label": "Skills",
-      "category": "infrastructure-devops",
-      "top": "hashicorp-agent-skills/azure-image-builder",
-      "alternatives": [
-        "hashicorp-agent-skills/provider-docs",
-        "hashicorp-agent-skills/push-to-registry"
-      ]
-    },
-    {
-      "id": "c-40819fe4",
-      "label": "Skills",
-      "category": "infrastructure-devops",
-      "top": "garrytan-gstack/ci-audit",
-      "alternatives": [
-        "nextlevelbuilder-ui-ux-pro-max-skill/brand",
-        "googleworkspace-cli/gws-admin-reports"
+        "remotion-dev-skills/remotion-captions",
+        "remotion-dev-skills/remotion-license"
       ]
     },
     {
       "id": "c-46933c93",
       "label": "Skills",
-      "category": "mobile",
-      "top": "expo-skills/expo-module",
-      "alternatives": [
-        "expo-skills/expo-dev-client",
-        "zenstory-ai-drama-skills/short-drama"
-      ]
-    },
-    {
-      "id": "c-4ad546d4",
-      "label": "Skills",
-      "category": "engineering",
-      "top": "skyfiredao-oh-my-tcmpowers/omtp-analyze-zhengzhuang",
-      "alternatives": [
-        "skyfiredao-oh-my-tcmpowers/omtp-core-fxj",
-        "skyfiredao-oh-my-tcmpowers/omtp-core-yyd"
-      ]
-    },
-    {
-      "id": "c-4f682bb8",
-      "label": "Skills",
-      "category": "security",
-      "top": "paperclipai-paperclip/deal-with-security-advisory",
-      "alternatives": [
-        "cherryhq-cherry-studio/gh-stack",
-        "k-dense-ai-scientific-agent-skills/cantera"
-      ]
-    },
-    {
-      "id": "c-51d2ac24",
-      "label": "Skills",
       "category": "data",
-      "top": "phuryn-pm-skills/sql-queries",
+      "top": "zenstory-ai-drama-skills/short-drama",
       "alternatives": [
-        "k-dense-ai-scientific-agent-skills/benchling-integration",
-        "zebbern-claude-code-guide/data-viz-renderer"
+        "zenstory-ai-drama-skills/short-drama-assets",
+        "zenstory-ai-drama-skills/short-drama-develop"
+      ]
+    },
+    {
+      "id": "c-5040b000",
+      "label": "Skills",
+      "category": "writing",
+      "top": "gabelul-stitch-kit/stitch-mcp-edit-screens",
+      "alternatives": [
+        "gabelul-stitch-kit/stitch-mcp-generate-screen-from-text",
+        "gabelul-stitch-kit/stitch-mcp-list-screens"
       ]
     },
     {
       "id": "c-539a1e8e",
       "label": "Skills",
-      "category": "marketing-growth",
-      "top": "yikart-aitoearn/crawling-social-media",
+      "category": "automation",
+      "top": "vercel-labs-agent-browser/slack",
       "alternatives": [
-        "phuryn-pm-skills/cohort-analysis",
-        "yikart-aitoearn/grill-with-docs"
+        "yikart-aitoearn/crawling-social-media",
+        "yikart-aitoearn/extracting-thumbnails"
+      ]
+    },
+    {
+      "id": "c-59211864",
+      "label": "Skills",
+      "category": "ai",
+      "top": "sickn33-agentic-awesome-skills/agent-evaluation",
+      "alternatives": [
+        "sickn33-agentic-awesome-skills/agent-evaluation-reporting",
+        "sickn33-antigravity-awesome-skills/agent-evaluation"
       ]
     },
     {
       "id": "c-5ee7d162",
       "label": "Skills",
       "category": "engineering",
-      "top": "mattpocock-skills/codebase-design",
+      "top": "tt-a1i-archify/simplify-codebase",
       "alternatives": [
-        "mattpocock-skills/migrate-to-shoehorn",
-        "vercel-labs-agent-browser/agentcore"
+        "vercel-labs-agent-browser/agentcore",
+        "garrytan-gstack/build-check"
       ]
     },
     {
       "id": "c-5f56f45f",
       "label": "Skills",
-      "category": "docs-productivity",
-      "top": "juliusbrussee-caveman/caveman-commit",
+      "category": "ai",
+      "top": "orchestra-research-ai-research-skills/axolotl",
       "alternatives": [
-        "juliusbrussee-caveman/caveman-evidence-review",
-        "paperclipai-paperclip/doc-maintenance"
+        "juliusbrussee-caveman/cavecrew",
+        "alchaincyf-huashu-skills/huashu-speech-coach"
+      ]
+    },
+    {
+      "id": "c-607ebbf5",
+      "label": "Skills",
+      "category": "engineering",
+      "top": "mattpocock-skills/scaffold-exercises",
+      "alternatives": [
+        "cherryhq-cherry-studio/create-skill",
+        "yikart-aitoearn/grill-with-docs"
+      ]
+    },
+    {
+      "id": "c-61c92eca",
+      "label": "Skills",
+      "category": "engineering",
+      "top": "majiayu000-spellbook/idea-analogist",
+      "alternatives": [
+        "majiayu000-spellbook/idea-devils-advocate",
+        "majiayu000-spellbook/idea-research"
       ]
     },
     {
       "id": "c-6c553e60",
       "label": "Skills",
       "category": "marketing-growth",
-      "top": "agricidaniel-claude-ads/ads-audit",
+      "top": "ryze-ai-adgent-open-seo-mcp-claude-skills/seo-vs-ads",
       "alternatives": [
-        "agricidaniel-claude-ads/ads-google",
-        "agricidaniel-claude-ads/ads-meta"
+        "agricidaniel-claude-ads/ads-audit",
+        "agricidaniel-claude-ads/ads-google"
       ]
     },
     {
       "id": "c-711dbfc6",
       "label": "Skills",
-      "category": "communication",
-      "top": "googleworkspace-cli/gws-gmail-reply",
+      "category": "writing",
+      "top": "zenstory-ai-oh-story-claudecode/story",
       "alternatives": [
-        "googleworkspace-cli/gws-gmail-reply-all",
-        "zenstory-ai-oh-story-claudecode/story"
+        "zenstory-ai-oh-story-claudecode/story-cover",
+        "zenstory-ai-oh-story-claudecode/story-long-scan"
       ]
     },
     {
@@ -228,48 +198,68 @@
       "category": "business-ops",
       "top": "sickn33-antigravity-awesome-skills/api-contract-testing",
       "alternatives": [
-        "wshobson-agents/api-design-principles",
-        "mukul975-anthropic-cybersecurity-skills/analyzing-api-gateway-access-logs"
+        "sickn33-antigravity-awesome-skills/k6-load-testing",
+        "wshobson-agents/api-design-principles"
       ]
     },
     {
       "id": "c-7be42512",
       "label": "Skills",
+      "category": "ai",
+      "top": "ryze-ai-adgent-open-seo-mcp-claude-skills/ai-visibility",
+      "alternatives": [
+        "alchaincyf-huashu-skills/huashu-proofreading",
+        "microsoft-azure-skills/azure-aigateway"
+      ]
+    },
+    {
+      "id": "c-81a0292a",
+      "label": "Skills",
       "category": "engineering",
-      "top": "mattpocock-skills/scaffold-exercises",
+      "top": "nexscope-ai-ecommerce-skills/dropshipping-product-research",
       "alternatives": [
-        "github-awesome-copilot/acreadiness-generate-instructions",
-        "zubair-trabzada-geo-seo-claude/geo-report-pdf"
+        "skyfiredao-dreampowers/dp-review-final-report",
+        "alchaincyf-huashu-skills/huashu-research"
       ]
     },
     {
-      "id": "c-823eca93",
+      "id": "c-8f314c3a",
       "label": "Skills",
-      "category": "testing",
-      "top": "sickn33-antigravity-awesome-skills/k6-load-testing",
+      "category": "design-ui",
+      "top": "google-labs-code-stitch-skills/enhance-prompt",
       "alternatives": [
-        "wshobson-agents/temporal-python-testing",
-        "zebbern-claude-code-guide/burp-suite-testing"
+        "google-labs-code-stitch-skills/manage-design-system",
+        "google-labs-code-stitch-skills/react-vite-dashboard"
       ]
     },
     {
-      "id": "c-8efcd8aa",
+      "id": "c-9347372e",
       "label": "Skills",
-      "category": "infrastructure-devops",
-      "top": "hashicorp-agent-skills/terraform-policy",
+      "category": "communication",
+      "top": "googleworkspace-cli/gws-calendar-agenda",
       "alternatives": [
-        "nexu-io-open-design/audio-jingle",
-        "obsidianmd-obsidian-skills/defuddle"
+        "googleworkspace-cli/gws-events-renew",
+        "googleworkspace-cli/gws-events-subscribe"
+      ]
+    },
+    {
+      "id": "c-99b34c00",
+      "label": "Skills",
+      "category": "engineering",
+      "top": "zebbern-claude-code-guide/composition-patterns",
+      "alternatives": [
+        "wanshuiyin-auto-claude-code-research-in-sleep/ablation-planner",
+        "vercel-labs-agent-skills/composition-patterns"
       ]
     },
     {
       "id": "c-aaf06b44",
       "label": "Skills",
-      "category": "automation",
-      "top": "vercel-labs-agent-browser/slack",
+      "category": "art-creative",
+      "top": "jimliu-baoyu-skills/baoyu-youtube-transcript",
       "alternatives": [
-        "jimliu-baoyu-skills/baoyu-danger-gemini-web",
-        "mattpocock-skills/domain-modeling"
+        "phuryn-pm-skills/dummy-dataset",
+        "paperclipai-paperclip/doc-maintenance"
       ]
     },
     {
@@ -283,73 +273,53 @@
       ]
     },
     {
-      "id": "c-b0cd4ce9",
-      "label": "Skills",
-      "category": "ai",
-      "top": "orchestra-research-ai-research-skills/axolotl",
-      "alternatives": [
-        "nanocoai-nanoclaw/add-dial-number",
-        "nanocoai-nanoclaw/add-karpathy-llm-wiki"
-      ]
-    },
-    {
-      "id": "c-b1b8cef8",
-      "label": "Skills",
-      "category": "ai",
-      "top": "orchestra-research-ai-research-skills/rwkv",
-      "alternatives": [
-        "team-telnyx-ai/telnyx-ai-assistants-go",
-        "team-telnyx-ai/telnyx-ai-assistants-java"
-      ]
-    },
-    {
       "id": "c-b1c04747",
       "label": "Skills",
       "category": "design-ui",
       "top": "sickn33-agentic-awesome-skills/fixing-accessibility",
       "alternatives": [
         "sickn33-agentic-awesome-skills/ui-a11y",
-        "sickn33-agentic-awesome-skills/ui-states"
+        "sickn33-antigravity-awesome-skills/fixing-accessibility"
       ]
     },
     {
       "id": "c-b263d40a",
       "label": "Skills",
-      "category": "ai",
-      "top": "cherryhq-cherry-studio/create-skill",
+      "category": "integrations",
+      "top": "larksuite-cli/lark-skill-maker",
       "alternatives": [
-        "yikart-aitoearn/write-a-skill",
-        "larksuite-cli/lark-skill-maker"
-      ]
-    },
-    {
-      "id": "c-b83045f4",
-      "label": "Skills",
-      "category": "security",
-      "top": "jimliu-baoyu-skills/baoyu-danger-x-to-markdown",
-      "alternatives": [
-        "jimliu-baoyu-skills/baoyu-url-to-markdown",
-        "egonex-ai-understand-anything/understand-diff"
+        "skyfiredao-qmenpowers/qmen-dunjia",
+        "devohmycode-skills-atlas/skills-atlas"
       ]
     },
     {
       "id": "c-ba40ad61",
       "label": "Skills",
-      "category": "engineering",
-      "top": "garrytan-gstack/context-save",
+      "category": "data",
+      "top": "nexu-io-open-design/github-dashboard",
       "alternatives": [
-        "vercel-labs-agent-browser/electron",
-        "phuryn-pm-skills/outcome-roadmap"
+        "laravel-boost/pennant-development",
+        "zenstory-ai-novel-to-game/novel-to-game"
       ]
     },
     {
-      "id": "c-be740bd5",
+      "id": "c-bc258afb",
       "label": "Skills",
-      "category": "data",
-      "top": "nexu-io-open-design/flowai-live-dashboard-template",
+      "category": "design-ui",
+      "top": "nextlevelbuilder-ui-ux-pro-max-skill/banner-design",
       "alternatives": [
-        "mukul975-anthropic-cybersecurity-skills/analyzing-azure-activity-logs-for-threats",
-        "phuryn-pm-skills/strategy-red-team"
+        "jakeschincariol-replica-skill/replica-design",
+        "101-skills-superpowers/logo-design-guide"
+      ]
+    },
+    {
+      "id": "c-c4ad9949",
+      "label": "Skills",
+      "category": "engineering",
+      "top": "nexscope-ai-ecommerce-skills/brand-protection-ebay",
+      "alternatives": [
+        "nexscope-ai-ecommerce-skills/brand-protection-shopify",
+        "nexscope-ai-ecommerce-skills/brand-protection-tiktok"
       ]
     },
     {
@@ -360,6 +330,16 @@
       "alternatives": [
         "wshobson-agents/event-store-design",
         "wshobson-agents/projection-patterns"
+      ]
+    },
+    {
+      "id": "c-c880932f",
+      "label": "Skills",
+      "category": "design-ui",
+      "top": "nextlevelbuilder-ui-ux-pro-max-skill/brand",
+      "alternatives": [
+        "microsoft-azure-skills/azure-kusto-irql",
+        "skyfiredao-oh-my-tcmpowers/omtp-core-fxj"
       ]
     },
     {
@@ -376,10 +356,10 @@
       "id": "c-d1f5a8b5",
       "label": "Skills",
       "category": "ai",
-      "top": "sickn33-agentic-awesome-skills/agent-evaluation",
+      "top": "davila7-claude-code-templates/ai-agents-architect",
       "alternatives": [
-        "sickn33-agentic-awesome-skills/agent-evaluation-reporting",
-        "sickn33-antigravity-awesome-skills/agent-evaluation"
+        "google-agents-cli/google-agents-cli-publish",
+        "vercel-labs-agent-browser/poppy"
       ]
     },
     {
@@ -393,73 +373,93 @@
       ]
     },
     {
+      "id": "c-e05c53a6",
+      "label": "Skills",
+      "category": "infrastructure-devops",
+      "top": "garrytan-gstack/ci-audit",
+      "alternatives": [
+        "github-awesome-copilot/acreadiness-generate-instructions",
+        "zubair-trabzada-geo-seo-claude/geo-report-pdf"
+      ]
+    },
+    {
       "id": "c-e2d9d3ba",
       "label": "Skills",
       "category": "data",
-      "top": "phuryn-pm-skills/dummy-dataset",
+      "top": "nexu-io-open-design/flowai-live-dashboard-template",
       "alternatives": [
-        "k-dense-ai-scientific-agent-skills/bgpt-paper-search",
-        "mukul975-anthropic-cybersecurity-skills/analyzing-cloud-storage-access-patterns"
+        "k-dense-ai-scientific-agent-skills/benchling-integration",
+        "k-dense-ai-scientific-agent-skills/bgpt-paper-search"
       ]
     },
     {
       "id": "c-e55dc137",
       "label": "Skills",
       "category": "integrations",
-      "top": "larksuite-cli/lark-approval",
+      "top": "larksuite-cli/lark-event",
       "alternatives": [
-        "larksuite-cli/lark-contact",
-        "larksuite-cli/lark-meeting"
-      ]
-    },
-    {
-      "id": "c-e8ad8947",
-      "label": "Skills",
-      "category": "testing",
-      "top": "datit309-supergraph/fix",
-      "alternatives": [
-        "mattpocock-skills/writing-fragments",
-        "mattpocock-skills/writing-beats"
+        "vercel-labs-skills/triage",
+        "larksuite-cli/lark-approval"
       ]
     },
     {
       "id": "c-ebf9b62b",
       "label": "Skills",
-      "category": "ai",
-      "top": "yikart-aitoearn/editing-images",
+      "category": "design-ui",
+      "top": "cherryhq-cherry-studio/cherry-studio-feedback",
       "alternatives": [
-        "yikart-aitoearn/editing-videos",
-        "ceeon-videocut-skills/chengfeng-export"
+        "ceeon-videocut-skills/chengfeng-export",
+        "ceeon-videocut-skills/chengfeng-subtitle"
       ]
     },
     {
       "id": "c-f224be5f",
       "label": "Examples",
-      "category": "design-ui",
-      "top": "heygen-com-hyperframes/wireframe-portal-title",
+      "category": "ai",
+      "top": "yikart-aitoearn/analyzing-videos",
       "alternatives": [
-        "alchaincyf-huashu-skills/huashu-article-edit",
-        "prime-skills-runcomfy-agent-skills/flux-kontext"
+        "yikart-aitoearn/composing-videos",
+        "heygen-com-hyperframes/style-sampling"
       ]
     },
     {
       "id": "c-f2c6bdac",
       "label": "Skills",
       "category": "engineering",
-      "top": "obra-superpowers/requesting-code-review",
+      "top": "jeffallan-claude-skills/csharp-developer",
       "alternatives": [
-        "obra-superpowers/receiving-code-review",
-        "cherryhq-cherry-studio/cherry-studio-feedback"
+        "jimliu-baoyu-skills/baoyu-danger-gemini-web",
+        "mattpocock-skills/codebase-design"
       ]
     },
     {
       "id": "c-fbfa28ab",
       "label": "Skills",
       "category": "engineering",
-      "top": "obra-superpowers/finishing-a-development-branch",
+      "top": "garrytan-gstack/context-save",
       "alternatives": [
-        "nanocoai-nanoclaw/dial-cli",
-        "google-agents-cli/google-agents-cli-publish"
+        "vercel-labs-agent-browser/electron",
+        "expo-skills/expo-module"
+      ]
+    },
+    {
+      "id": "c-fc7319b5",
+      "label": "Skills",
+      "category": "docs-productivity",
+      "top": "juliusbrussee-caveman/caveman-commit",
+      "alternatives": [
+        "juliusbrussee-caveman/caveman-evidence-review",
+        "juliusbrussee-caveman/caveman-manage"
+      ]
+    },
+    {
+      "id": "c-fcefc5ad",
+      "label": "Skills",
+      "category": "engineering",
+      "top": "jimliu-baoyu-skills/baoyu-compress-image",
+      "alternatives": [
+        "hashicorp-agent-skills/azure-image-builder",
+        "ryze-ai-adgent-open-seo-mcp-claude-skills/content-brief"
       ]
     }
   ]

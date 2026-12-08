@@ -1,118 +1,88 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-07T15:37:20.310Z",
+  "generatedAt": "2026-12-08T15:38:51.253Z",
   "totals": {
-    "previous": 2119,
-    "current": 2127,
+    "previous": 2127,
+    "current": 2128,
     "added": [
-      "garrytan-gstack/design-taste",
-      "github-awesome-copilot/activity-log",
-      "github-awesome-copilot/adobe-after-effects-integrations",
-      "github-awesome-copilot/adobe-after-effects-scripting",
-      "othmanadi-planning-with-files/skill",
-      "team-telnyx-ai/telnyx-kit-architecture-patterns",
-      "team-telnyx-ai/telnyx-kit-debugging",
-      "team-telnyx-ai/telnyx-kit-guardrails",
-      "team-telnyx-ai/telnyx-kit-product-navigator",
-      "team-telnyx-ai/telnyx-kit-quickstart",
-      "team-telnyx-ai/telnyx-kit-twilio-switch",
-      "zy839971925-zyy-agent-deep-research-workflow-skills/audit-verification",
-      "zy839971925-zyy-agent-deep-research-workflow-skills/decision-analysis",
-      "zy839971925-zyy-agent-deep-research-workflow-skills/deep-research",
-      "zy839971925-zyy-agent-deep-research-workflow-skills/execution-control",
-      "zy839971925-zyy-agent-deep-research-workflow-skills/reasoning-core",
-      "zy839971925-zyy-agent-deep-research-workflow-skills/reasoning-workflow",
-      "zy839971925-zyy-agent-deep-research-workflow-skills/workflow-learning"
+      "virgiliojr94-book-to-skill/skill"
     ],
-    "removed": [
-      "garrytan-gstack/deslop-shared-libs",
-      "github-awesome-copilot/agentic-eval",
-      "github-awesome-copilot/ai-prompt-engineering-safety-review",
-      "github-awesome-copilot/ai-ready",
-      "team-telnyx-ai/telnyx-email-domains-curl",
-      "team-telnyx-ai/telnyx-email-inbound-curl",
-      "team-telnyx-ai/telnyx-email-suppressions-curl",
-      "team-telnyx-ai/telnyx-messaging-curl",
-      "team-telnyx-ai/telnyx-messaging-go",
-      "team-telnyx-ai/telnyx-messaging-hosted-curl"
-    ],
+    "removed": [],
     "changed": [
-      "amelnagdy-delegate-skills/cursor-delegate",
-      "coreyhaines31-marketingskills/ads",
-      "coreyhaines31-marketingskills/ai-seo",
-      "coreyhaines31-marketingskills/analytics",
-      "coreyhaines31-marketingskills/attribution",
-      "coreyhaines31-marketingskills/cold-email",
+      "alibaba-open-code-review/open-code-review",
+      "alibaba-open-code-review/open-code-review-delegate",
+      "career-ops-hq-career-ops/career-ops",
+      "elementalsouls-claude-bughunter/hunt-business-logic",
+      "elementalsouls-claude-bughunter/hunt-cache-poison",
+      "fabricioctelles-skills/agent-ready-cloudflare",
       "garrytan-gstack/autoplan",
+      "garrytan-gstack/benchmark",
+      "garrytan-gstack/benchmark-models",
+      "garrytan-gstack/build-check",
+      "garrytan-gstack/canary",
+      "garrytan-gstack/captain",
+      "garrytan-gstack/ci-audit",
+      "garrytan-gstack/codex",
       "garrytan-gstack/design-consultation",
+      "garrytan-gstack/design-html",
+      "garrytan-gstack/design-motion",
       "garrytan-gstack/design-review",
       "garrytan-gstack/design-shotgun",
-      "github-awesome-copilot/create-canvas-extension",
+      "garrytan-gstack/design-taste",
+      "garrytan-gstack/gstack",
       "google-elephant-goldfish-model/egm-bootstrap",
-      "heygen-com-hyperframes/media-use",
-      "jeffallan-claude-skills/architecture-designer",
-      "jeffallan-claude-skills/chaos-engineer",
-      "jeffallan-claude-skills/code-reviewer",
-      "jeffallan-claude-skills/fastapi-expert",
-      "mattpocock-skills/setup-matt-pocock-skills",
-      "mattpocock-skills/setup-ts-deep-modules",
-      "othmanadi-planning-with-files/planning-with-files",
-      "othmanadi-planning-with-files/planning-with-files-ar",
-      "othmanadi-planning-with-files/planning-with-files-de",
-      "othmanadi-planning-with-files/planning-with-files-es",
-      "othmanadi-planning-with-files/planning-with-files-zh",
-      "othmanadi-planning-with-files/planning-with-files-zht",
-      "remotion-dev-skills/remotion-best-practices",
-      "remotion-dev-skills/remotion-captions",
-      "remotion-dev-skills/remotion-create",
-      "remotion-dev-skills/remotion-docs",
-      "remotion-dev-skills/remotion-elements",
-      "remotion-dev-skills/remotion-interactivity",
-      "remotion-dev-skills/remotion-license",
-      "remotion-dev-skills/remotion-maps",
-      "remotion-dev-skills/remotion-markup",
-      "remotion-dev-skills/remotion-multimedia",
-      "remotion-dev-skills/remotion-render",
-      "remotion-dev-skills/remotion-saas",
-      "remotion-dev-skills/remotion-studio",
-      "remotion-dev-skills/remotion-upgrade"
+      "heygen-com-hyperframes/changelog-video",
+      "heygen-com-hyperframes/hyperframes",
+      "imbad0202-academic-research-skills/academic-paper-reviewer",
+      "jeffallan-claude-skills/django-storages-s3",
+      "michael-denyer-pstack-claude/automate-me",
+      "michael-denyer-pstack-claude/create-formal-verification-skill",
+      "michael-denyer-pstack-claude/create-verification-skill",
+      "nextlevelbuilder-ui-ux-pro-max-skill/ui-ux-pro-max",
+      "nextlevelbuilder/ui-ux-pro-max",
+      "santifer-career-ops/career-ops",
+      "team-telnyx-ai/telnyx-meeting-bot",
+      "thedotmack-claude-mem/agent-cost-report",
+      "thedotmack-claude-mem/backup-setup",
+      "thedotmack-claude-mem/community-sweep",
+      "vercel-labs-agent-browser/core"
     ]
   },
   "sources": [
     {
       "source": "agentskills",
       "candidates": 100,
-      "fetchedAt": "2026-12-07T15:37:20.310Z"
+      "fetchedAt": "2026-12-08T15:38:51.253Z"
     },
     {
       "source": "github:agent-skills",
-      "candidates": 535,
-      "fetchedAt": "2026-12-07T15:37:20.310Z"
+      "candidates": 538,
+      "fetchedAt": "2026-12-08T15:38:51.253Z"
     },
     {
       "source": "github:ai-agent-skills",
       "candidates": 360,
-      "fetchedAt": "2026-12-07T15:37:20.310Z"
+      "fetchedAt": "2026-12-08T15:38:51.253Z"
     },
     {
       "source": "github:claude-code-skills",
       "candidates": 430,
-      "fetchedAt": "2026-12-07T15:37:20.310Z"
+      "fetchedAt": "2026-12-08T15:38:51.253Z"
     },
     {
       "source": "github:claude-skills",
       "candidates": 441,
-      "fetchedAt": "2026-12-07T15:37:20.310Z"
+      "fetchedAt": "2026-12-08T15:38:51.253Z"
     },
     {
       "source": "github:opencode-skills",
       "candidates": 361,
-      "fetchedAt": "2026-12-07T15:37:20.310Z"
+      "fetchedAt": "2026-12-08T15:38:51.253Z"
     },
     {
       "source": "seeds",
       "candidates": 845,
-      "fetchedAt": "2026-12-07T15:37:20.310Z",
+      "fetchedAt": "2026-12-08T15:38:51.253Z",
       "warnings": [
         "PleasePrompto/notebooklm-skill: archived"
       ]
@@ -121,23 +91,5 @@
   "gaps": [
     "source seeds: PleasePrompto/notebooklm-skill: archived"
   ],
-  "reviewQueue": [
-    "team-telnyx-ai/telnyx-kit-architecture-patterns",
-    "github-awesome-copilot/activity-log",
-    "team-telnyx-ai/telnyx-kit-product-navigator",
-    "github-awesome-copilot/adobe-after-effects-scripting",
-    "team-telnyx-ai/telnyx-kit-debugging",
-    "team-telnyx-ai/telnyx-kit-twilio-switch",
-    "othmanadi-planning-with-files/skill",
-    "github-awesome-copilot/adobe-after-effects-integrations",
-    "zy839971925-zyy-agent-deep-research-workflow-skills/reasoning-workflow",
-    "zy839971925-zyy-agent-deep-research-workflow-skills/audit-verification",
-    "zy839971925-zyy-agent-deep-research-workflow-skills/decision-analysis",
-    "zy839971925-zyy-agent-deep-research-workflow-skills/deep-research",
-    "zy839971925-zyy-agent-deep-research-workflow-skills/execution-control",
-    "zy839971925-zyy-agent-deep-research-workflow-skills/reasoning-core",
-    "garrytan-gstack/design-taste",
-    "zy839971925-zyy-agent-deep-research-workflow-skills/workflow-learning",
-    "team-telnyx-ai/telnyx-kit-guardrails"
-  ]
+  "reviewQueue": []
 }
