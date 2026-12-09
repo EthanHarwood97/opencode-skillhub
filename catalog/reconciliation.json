@@ -1,88 +1,104 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-08T15:38:51.253Z",
+  "generatedAt": "2026-12-09T18:00:48.260Z",
   "totals": {
-    "previous": 2127,
-    "current": 2128,
+    "previous": 2128,
+    "current": 2132,
     "added": [
-      "virgiliojr94-book-to-skill/skill"
+      "alexander-danilenko-cortex-claude-code-plugins/factory-local",
+      "amelnagdy-delegate-skills/devin-delegate",
+      "amelnagdy-delegate-skills/trae-delegate",
+      "cherryhq-cherry-studio/cherry-settings-ui",
+      "emilkowalski-skills/interrupt-ui",
+      "microsoft-azure-skills/azure-appservice-deploy",
+      "tryatlas-atlas/plugin-creator",
+      "tryatlas-atlas/skill-creator",
+      "tryatlas-atlas/skill-installer"
     ],
-    "removed": [],
+    "removed": [
+      "alexander-danilenko-cortex-claude-code-plugins/typescript",
+      "amelnagdy-delegate-skills/warp-delegate",
+      "amelnagdy-delegate-skills/zcode-delegate",
+      "cherryhq-cherry-studio/claude-automation-recommender",
+      "emilkowalski-skills/review-animations"
+    ],
     "changed": [
-      "alibaba-open-code-review/open-code-review",
-      "alibaba-open-code-review/open-code-review-delegate",
-      "career-ops-hq-career-ops/career-ops",
-      "elementalsouls-claude-bughunter/hunt-business-logic",
-      "elementalsouls-claude-bughunter/hunt-cache-poison",
-      "fabricioctelles-skills/agent-ready-cloudflare",
+      "amelnagdy-delegate-skills/agy-delegate",
+      "amelnagdy-delegate-skills/vibe-delegate",
+      "browser-use/browser-use",
+      "coreyhaines31-marketingskills/ab-testing",
+      "coreyhaines31-marketingskills/ad-creative",
+      "coreyhaines31-marketingskills/analytics",
+      "coreyhaines31-marketingskills/cold-email",
+      "coreyhaines31-marketingskills/copywriting",
+      "coupler-io-skills/skill-review",
+      "czlonkowski-n8n-skills/n8n-agents",
+      "czlonkowski-n8n-skills/n8n-code-javascript",
+      "czlonkowski-n8n-skills/n8n-code-python",
+      "czlonkowski-n8n-skills/n8n-self-hosting",
+      "emilkowalski-skills/ask-emil",
       "garrytan-gstack/autoplan",
-      "garrytan-gstack/benchmark",
-      "garrytan-gstack/benchmark-models",
-      "garrytan-gstack/build-check",
-      "garrytan-gstack/canary",
-      "garrytan-gstack/captain",
-      "garrytan-gstack/ci-audit",
-      "garrytan-gstack/codex",
-      "garrytan-gstack/design-consultation",
-      "garrytan-gstack/design-html",
-      "garrytan-gstack/design-motion",
-      "garrytan-gstack/design-review",
-      "garrytan-gstack/design-shotgun",
-      "garrytan-gstack/design-taste",
-      "garrytan-gstack/gstack",
-      "google-elephant-goldfish-model/egm-bootstrap",
-      "heygen-com-hyperframes/changelog-video",
-      "heygen-com-hyperframes/hyperframes",
-      "imbad0202-academic-research-skills/academic-paper-reviewer",
-      "jeffallan-claude-skills/django-storages-s3",
-      "michael-denyer-pstack-claude/automate-me",
-      "michael-denyer-pstack-claude/create-formal-verification-skill",
-      "michael-denyer-pstack-claude/create-verification-skill",
-      "nextlevelbuilder-ui-ux-pro-max-skill/ui-ux-pro-max",
-      "nextlevelbuilder/ui-ux-pro-max",
-      "santifer-career-ops/career-ops",
-      "team-telnyx-ai/telnyx-meeting-bot",
-      "thedotmack-claude-mem/agent-cost-report",
-      "thedotmack-claude-mem/backup-setup",
-      "thedotmack-claude-mem/community-sweep",
-      "vercel-labs-agent-browser/core"
+      "github-awesome-copilot/awesome-copilot-plugin-review",
+      "github-awesome-copilot/code-review",
+      "google-agents-cli/google-agents-cli-adk-code",
+      "google-agents-cli/google-agents-cli-deploy",
+      "google-agents-cli/google-agents-cli-eval",
+      "google-agents-cli/google-agents-cli-observability",
+      "google-agents-cli/google-agents-cli-publish",
+      "google-agents-cli/google-agents-cli-scaffold",
+      "google-agents-cli/google-agents-cli-workflow",
+      "google-elephant-goldfish-model/egm-review",
+      "heygen-com-hyperframes/hyperframes-cli",
+      "larksuite-cli/lark-doc",
+      "mattpocock-skills/grilling",
+      "microsoft-azure-skills/airunway-aks-setup",
+      "team-telnyx-ai/telnyx-ai-inference-curl",
+      "team-telnyx-ai/telnyx-ai-inference-go",
+      "team-telnyx-ai/telnyx-ai-inference-java",
+      "team-telnyx-ai/telnyx-ai-inference-javascript",
+      "team-telnyx-ai/telnyx-ai-inference-python",
+      "team-telnyx-ai/telnyx-ai-inference-ruby",
+      "zenstory-ai-drama-skills/short-drama",
+      "zenstory-ai-drama-skills/short-drama-develop",
+      "zenstory-ai-drama-skills/short-drama-produce",
+      "zenstory-ai-drama-skills/short-drama-video-prompts"
     ]
   },
   "sources": [
     {
       "source": "agentskills",
       "candidates": 100,
-      "fetchedAt": "2026-12-08T15:38:51.253Z"
+      "fetchedAt": "2026-12-09T18:00:48.260Z"
     },
     {
       "source": "github:agent-skills",
       "candidates": 538,
-      "fetchedAt": "2026-12-08T15:38:51.253Z"
+      "fetchedAt": "2026-12-09T18:00:48.260Z"
     },
     {
       "source": "github:ai-agent-skills",
       "candidates": 360,
-      "fetchedAt": "2026-12-08T15:38:51.253Z"
+      "fetchedAt": "2026-12-09T18:00:48.260Z"
     },
     {
       "source": "github:claude-code-skills",
       "candidates": 430,
-      "fetchedAt": "2026-12-08T15:38:51.253Z"
+      "fetchedAt": "2026-12-09T18:00:48.260Z"
     },
     {
       "source": "github:claude-skills",
       "candidates": 441,
-      "fetchedAt": "2026-12-08T15:38:51.253Z"
+      "fetchedAt": "2026-12-09T18:00:48.260Z"
     },
     {
       "source": "github:opencode-skills",
       "candidates": 361,
-      "fetchedAt": "2026-12-08T15:38:51.253Z"
+      "fetchedAt": "2026-12-09T18:00:48.260Z"
     },
     {
       "source": "seeds",
-      "candidates": 845,
-      "fetchedAt": "2026-12-08T15:38:51.253Z",
+      "candidates": 846,
+      "fetchedAt": "2026-12-09T18:00:48.260Z",
       "warnings": [
         "PleasePrompto/notebooklm-skill: archived"
       ]
@@ -91,5 +107,15 @@
   "gaps": [
     "source seeds: PleasePrompto/notebooklm-skill: archived"
   ],
-  "reviewQueue": []
+  "reviewQueue": [
+    "tryatlas-atlas/skill-installer",
+    "emilkowalski-skills/interrupt-ui",
+    "microsoft-azure-skills/azure-appservice-deploy",
+    "amelnagdy-delegate-skills/trae-delegate",
+    "tryatlas-atlas/skill-creator",
+    "cherryhq-cherry-studio/cherry-settings-ui",
+    "tryatlas-atlas/plugin-creator",
+    "alexander-danilenko-cortex-claude-code-plugins/factory-local",
+    "amelnagdy-delegate-skills/devin-delegate"
+  ]
 }
