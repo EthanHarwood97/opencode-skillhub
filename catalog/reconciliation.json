@@ -1,104 +1,123 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-09T18:00:48.260Z",
+  "generatedAt": "2026-12-10T19:49:59.063Z",
   "totals": {
-    "previous": 2128,
-    "current": 2132,
+    "previous": 2132,
+    "current": 2115,
     "added": [
-      "alexander-danilenko-cortex-claude-code-plugins/factory-local",
-      "amelnagdy-delegate-skills/devin-delegate",
-      "amelnagdy-delegate-skills/trae-delegate",
-      "cherryhq-cherry-studio/cherry-settings-ui",
-      "emilkowalski-skills/interrupt-ui",
-      "microsoft-azure-skills/azure-appservice-deploy",
-      "tryatlas-atlas/plugin-creator",
-      "tryatlas-atlas/skill-creator",
-      "tryatlas-atlas/skill-installer"
+      "konglong87-superpm/pm-assumption"
     ],
     "removed": [
-      "alexander-danilenko-cortex-claude-code-plugins/typescript",
-      "amelnagdy-delegate-skills/warp-delegate",
-      "amelnagdy-delegate-skills/zcode-delegate",
-      "cherryhq-cherry-studio/claude-automation-recommender",
-      "emilkowalski-skills/review-animations"
+      "konglong87-superpm/pm-priority",
+      "skyfiredao-oh-my-tcmpowers/omtp-analyze-fangji",
+      "skyfiredao-oh-my-tcmpowers/omtp-analyze-maizhen",
+      "skyfiredao-oh-my-tcmpowers/omtp-analyze-zhengzhuang",
+      "skyfiredao-oh-my-tcmpowers/omtp-analyze-zhenjiu",
+      "skyfiredao-oh-my-tcmpowers/omtp-core-bzl",
+      "skyfiredao-oh-my-tcmpowers/omtp-core-fxj",
+      "skyfiredao-oh-my-tcmpowers/omtp-core-yyd",
+      "skyfiredao-oh-my-tcmpowers/omtp-core-zj",
+      "skyfiredao-oh-my-tcmpowers/omtp-rules-bzl",
+      "skyfiredao-oh-my-tcmpowers/omtp-rules-fxj1xz",
+      "skyfiredao-oh-my-tcmpowers/omtp-rules-fxj2d6s",
+      "skyfiredao-oh-my-tcmpowers/omtp-rules-fxj5z",
+      "skyfiredao-oh-my-tcmpowers/omtp-rules-sanjiao",
+      "skyfiredao-oh-my-tcmpowers/omtp-rules-wei-qi-ying-xue",
+      "skyfiredao-oh-my-tcmpowers/omtp-rules-yyd",
+      "skyfiredao-oh-my-tcmpowers/omtp-rules-ziwu-liuzhu",
+      "skyfiredao-oh-my-tcmpowers/omtp-rules-zj"
     ],
     "changed": [
-      "amelnagdy-delegate-skills/agy-delegate",
-      "amelnagdy-delegate-skills/vibe-delegate",
-      "browser-use/browser-use",
-      "coreyhaines31-marketingskills/ab-testing",
-      "coreyhaines31-marketingskills/ad-creative",
-      "coreyhaines31-marketingskills/analytics",
-      "coreyhaines31-marketingskills/cold-email",
-      "coreyhaines31-marketingskills/copywriting",
-      "coupler-io-skills/skill-review",
-      "czlonkowski-n8n-skills/n8n-agents",
-      "czlonkowski-n8n-skills/n8n-code-javascript",
-      "czlonkowski-n8n-skills/n8n-code-python",
-      "czlonkowski-n8n-skills/n8n-self-hosting",
-      "emilkowalski-skills/ask-emil",
-      "garrytan-gstack/autoplan",
+      "emilkowalski-skills/animate",
+      "emilkowalski-skills/animate-expo",
+      "emilkowalski-skills/animation-performance",
+      "emilkowalski-skills/animation-vocabulary",
+      "emilkowalski-skills/apple-design",
+      "emilkowalski-skills/ask-sonner",
+      "emilkowalski-skills/break-ui",
+      "emilkowalski-skills/choreograph",
+      "emilkowalski-skills/emil-design-eng",
+      "emilkowalski-skills/find-animation-opportunities",
+      "emilkowalski-skills/fix-layout-shift",
+      "emilkowalski-skills/improve-animations",
+      "emilkowalski-skills/interrupt-ui",
+      "emilkowalski-skills/learn-taste",
+      "emilkowalski-skills/mobile-native",
+      "emilkowalski-skills/pick-ui-library",
+      "emilkowalski-skills/prototype",
+      "emilkowalski-skills/remove-animations",
+      "expo-skills/eas-simulator",
+      "garrytan-gstack/ci-audit",
+      "garrytan-gstack/design-taste",
       "github-awesome-copilot/awesome-copilot-plugin-review",
-      "github-awesome-copilot/code-review",
-      "google-agents-cli/google-agents-cli-adk-code",
-      "google-agents-cli/google-agents-cli-deploy",
-      "google-agents-cli/google-agents-cli-eval",
-      "google-agents-cli/google-agents-cli-observability",
-      "google-agents-cli/google-agents-cli-publish",
-      "google-agents-cli/google-agents-cli-scaffold",
-      "google-agents-cli/google-agents-cli-workflow",
-      "google-elephant-goldfish-model/egm-review",
-      "heygen-com-hyperframes/hyperframes-cli",
-      "larksuite-cli/lark-doc",
-      "mattpocock-skills/grilling",
-      "microsoft-azure-skills/airunway-aks-setup",
-      "team-telnyx-ai/telnyx-ai-inference-curl",
-      "team-telnyx-ai/telnyx-ai-inference-go",
-      "team-telnyx-ai/telnyx-ai-inference-java",
-      "team-telnyx-ai/telnyx-ai-inference-javascript",
-      "team-telnyx-ai/telnyx-ai-inference-python",
-      "team-telnyx-ai/telnyx-ai-inference-ruby",
-      "zenstory-ai-drama-skills/short-drama",
-      "zenstory-ai-drama-skills/short-drama-develop",
-      "zenstory-ai-drama-skills/short-drama-produce",
-      "zenstory-ai-drama-skills/short-drama-video-prompts"
+      "google-labs-code-stitch-skills/code-to-design",
+      "google-labs-code-stitch-skills/design-md",
+      "google-labs-code-stitch-skills/generate-design",
+      "google-labs-code-stitch-skills/manage-design-system",
+      "google-labs-code-stitch-skills/react-components",
+      "google-labs-code-stitch-skills/react-native",
+      "google-labs-code-stitch-skills/react-vite-dashboard",
+      "google-labs-code-stitch-skills/remotion",
+      "google-labs-code-stitch-skills/shadcn-ui",
+      "google-labs-code-stitch-skills/stitch-loop",
+      "google-labs-code-stitch-skills/upload-to-stitch",
+      "heygen-com-hyperframes/media-use",
+      "heygen-com-hyperframes/style-sampling",
+      "konglong87-superpm/pm-brainstorm",
+      "konglong87-superpm/pm-demand",
+      "konglong87-superpm/pm-mvp",
+      "larksuite-cli/lark-wiki",
+      "mattpocock-skills/ask-matt",
+      "morluto-rea/rea-changelog-update",
+      "morluto-rea/reverse-engineer-anything",
+      "neondatabase-agent-skills/neon-postgres",
+      "othmanadi-planning-with-files/planning-with-files",
+      "othmanadi-planning-with-files/planning-with-files-ar",
+      "othmanadi-planning-with-files/planning-with-files-de",
+      "othmanadi-planning-with-files/planning-with-files-es",
+      "othmanadi-planning-with-files/planning-with-files-zh",
+      "othmanadi-planning-with-files/planning-with-files-zht",
+      "pbakaus-impeccable/impeccable",
+      "topoteretes-cognee/cognee-performance",
+      "topoteretes-cognee/cognee-recall",
+      "vercel-labs-agent-browser/core"
     ]
   },
   "sources": [
     {
       "source": "agentskills",
       "candidates": 100,
-      "fetchedAt": "2026-12-09T18:00:48.260Z"
+      "fetchedAt": "2026-12-10T19:49:59.063Z"
     },
     {
       "source": "github:agent-skills",
       "candidates": 538,
-      "fetchedAt": "2026-12-09T18:00:48.260Z"
+      "fetchedAt": "2026-12-10T19:49:59.063Z"
     },
     {
       "source": "github:ai-agent-skills",
       "candidates": 360,
-      "fetchedAt": "2026-12-09T18:00:48.260Z"
+      "fetchedAt": "2026-12-10T19:49:59.063Z"
     },
     {
       "source": "github:claude-code-skills",
       "candidates": 430,
-      "fetchedAt": "2026-12-09T18:00:48.260Z"
+      "fetchedAt": "2026-12-10T19:49:59.063Z"
     },
     {
       "source": "github:claude-skills",
       "candidates": 441,
-      "fetchedAt": "2026-12-09T18:00:48.260Z"
+      "fetchedAt": "2026-12-10T19:49:59.063Z"
     },
     {
       "source": "github:opencode-skills",
-      "candidates": 361,
-      "fetchedAt": "2026-12-09T18:00:48.260Z"
+      "candidates": 344,
+      "fetchedAt": "2026-12-10T19:49:59.063Z"
     },
     {
       "source": "seeds",
       "candidates": 846,
-      "fetchedAt": "2026-12-09T18:00:48.260Z",
+      "fetchedAt": "2026-12-10T19:49:59.063Z",
       "warnings": [
         "PleasePrompto/notebooklm-skill: archived"
       ]
@@ -108,14 +127,6 @@
     "source seeds: PleasePrompto/notebooklm-skill: archived"
   ],
   "reviewQueue": [
-    "tryatlas-atlas/skill-installer",
-    "emilkowalski-skills/interrupt-ui",
-    "microsoft-azure-skills/azure-appservice-deploy",
-    "amelnagdy-delegate-skills/trae-delegate",
-    "tryatlas-atlas/skill-creator",
-    "cherryhq-cherry-studio/cherry-settings-ui",
-    "tryatlas-atlas/plugin-creator",
-    "alexander-danilenko-cortex-claude-code-plugins/factory-local",
-    "amelnagdy-delegate-skills/devin-delegate"
+    "konglong87-superpm/pm-assumption"
   ]
 }
