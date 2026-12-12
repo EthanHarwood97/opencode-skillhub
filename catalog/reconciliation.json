@@ -1,121 +1,90 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-11T21:00:53.953Z",
+  "generatedAt": "2026-12-12T19:46:44.913Z",
   "totals": {
-    "previous": 2115,
-    "current": 2138,
+    "previous": 2138,
+    "current": 2140,
     "added": [
-      "deadinternetstudios-100x-engineer-skill/100x",
-      "deadinternetstudios-100x-engineer-skill/100x-adhd",
-      "deadinternetstudios-100x-engineer-skill/100x-bakeoff",
-      "deadinternetstudios-100x-engineer-skill/100x-continue",
-      "deadinternetstudios-100x-engineer-skill/100x-grind",
-      "deadinternetstudios-100x-engineer-skill/100x-judge",
-      "deadinternetstudios-100x-engineer-skill/100x-mockup",
-      "deadinternetstudios-100x-engineer-skill/100x-overnight",
-      "deadinternetstudios-100x-engineer-skill/100x-report",
-      "deadinternetstudios-100x-engineer-skill/100x-setup",
-      "deadinternetstudios-100x-engineer-skill/100x-solo",
-      "deadinternetstudios-100x-engineer-skill/100x-status",
-      "deadinternetstudios-100x-engineer-skill/100x-wrapup",
-      "paperclipai-paperclip/honeycomb-tracing",
-      "skyfiredao-oh-my-tcmpowers/omtp-analyze-fangji",
-      "skyfiredao-oh-my-tcmpowers/omtp-analyze-maizhen",
-      "skyfiredao-oh-my-tcmpowers/omtp-analyze-zhengzhuang",
-      "skyfiredao-oh-my-tcmpowers/omtp-analyze-zhenjiu",
-      "skyfiredao-oh-my-tcmpowers/omtp-core-bzl",
-      "skyfiredao-oh-my-tcmpowers/omtp-core-fxj",
-      "skyfiredao-oh-my-tcmpowers/omtp-core-yyd",
-      "skyfiredao-oh-my-tcmpowers/omtp-core-zj",
-      "skyfiredao-oh-my-tcmpowers/omtp-rules-bzl",
-      "skyfiredao-oh-my-tcmpowers/omtp-rules-fxj1xz",
-      "skyfiredao-oh-my-tcmpowers/omtp-rules-fxj2d6s",
-      "skyfiredao-oh-my-tcmpowers/omtp-rules-fxj5z",
-      "skyfiredao-oh-my-tcmpowers/omtp-rules-sanjiao",
-      "skyfiredao-oh-my-tcmpowers/omtp-rules-wei-qi-ying-xue",
-      "skyfiredao-oh-my-tcmpowers/omtp-rules-yyd",
-      "skyfiredao-oh-my-tcmpowers/omtp-rules-ziwu-liuzhu",
-      "skyfiredao-oh-my-tcmpowers/omtp-rules-zj"
+      "dietrichgebert-ponytail/ponytail-task-to-pr",
+      "google-elephant-goldfish-model/egm"
     ],
-    "removed": [
-      "paperclipai-paperclip/create-case",
-      "zy839971925-zyy-agent-deep-research-workflow-skills/audit-verification",
-      "zy839971925-zyy-agent-deep-research-workflow-skills/decision-analysis",
-      "zy839971925-zyy-agent-deep-research-workflow-skills/deep-research",
-      "zy839971925-zyy-agent-deep-research-workflow-skills/execution-control",
-      "zy839971925-zyy-agent-deep-research-workflow-skills/reasoning-core",
-      "zy839971925-zyy-agent-deep-research-workflow-skills/reasoning-workflow",
-      "zy839971925-zyy-agent-deep-research-workflow-skills/workflow-learning"
-    ],
+    "removed": [],
     "changed": [
-      "alibaba-open-code-review/open-code-review",
-      "cherryhq-cherry-studio/gh-pr-review",
-      "coreyhaines31-marketingskills/ab-testing",
-      "coreyhaines31-marketingskills/ad-creative",
-      "coreyhaines31-marketingskills/ads",
-      "coreyhaines31-marketingskills/ai-seo",
-      "coreyhaines31-marketingskills/analytics",
-      "coreyhaines31-marketingskills/aso",
-      "coreyhaines31-marketingskills/attribution",
-      "coreyhaines31-marketingskills/churn-prevention",
-      "coreyhaines31-marketingskills/cold-email",
-      "coreyhaines31-marketingskills/content-strategy",
-      "coreyhaines31-marketingskills/conversion-tracking",
-      "coreyhaines31-marketingskills/cro",
-      "coreyhaines31-marketingskills/directory-submissions",
-      "google-elephant-goldfish-model/egm-bootstrap",
+      "cherryhq-cherry-studio/cherry-settings-ui",
+      "dietrichgebert-ponytail/ponytail-help",
+      "dietrichgebert-ponytail/ponytail-review",
+      "garrytan-gstack/autoplan",
+      "garrytan-gstack/benchmark",
+      "garrytan-gstack/canary",
+      "garrytan-gstack/careful",
+      "garrytan-gstack/codex",
+      "garrytan-gstack/design-consultation",
+      "garrytan-gstack/design-review",
+      "garrytan-gstack/design-taste",
       "google-elephant-goldfish-model/egm-brainstorm",
-      "google-elephant-goldfish-model/egm-draft",
-      "google-elephant-goldfish-model/egm-drift-report",
+      "google-elephant-goldfish-model/egm-in-chat",
       "google-elephant-goldfish-model/egm-review",
-      "mattpocock-skills/tdd",
-      "neondatabase-agent-skills/neon-functions",
-      "neondatabase-agent-skills/neon-postgres",
-      "pbakaus-impeccable/impeccable",
-      "prisma-skills/prisma-client-api",
-      "prisma-skills/prisma-upgrade-v7",
-      "vercel-labs-agent-browser/derive-client",
-      "vercel-labs-agent-skills/composition-patterns",
-      "vercel-labs-agent-skills/react-best-practices",
-      "vercel-labs-agent-skills/react-native-skills",
-      "vercel-labs-agent-skills/react-view-transitions"
+      "google-elephant-goldfish-model/egm-review-loop",
+      "mattpocock-skills/wayfinder",
+      "nanocoai-nanoclaw/add-codex",
+      "obra-superpowers/brainstorming",
+      "obra-superpowers/diagnosing-superpowers",
+      "obra-superpowers/executing-plans",
+      "obra-superpowers/finishing-a-development-branch",
+      "obra-superpowers/requesting-code-review",
+      "obra-superpowers/subagent-driven-development",
+      "obra-superpowers/systematic-debugging",
+      "obra-superpowers/using-git-worktrees",
+      "obra-superpowers/writing-plans",
+      "obra-superpowers/writing-skills",
+      "obra/brainstorming",
+      "othmanadi-planning-with-files/planning-with-files",
+      "othmanadi-planning-with-files/planning-with-files-ar",
+      "othmanadi-planning-with-files/planning-with-files-de",
+      "othmanadi-planning-with-files/planning-with-files-es",
+      "othmanadi-planning-with-files/planning-with-files-zh",
+      "othmanadi-planning-with-files/planning-with-files-zht",
+      "sickn33/mobile-design",
+      "simoneavogadro-android-reverse-engineering-skill/android-reverse-engineering",
+      "tt-a1i-archify/archify-pr",
+      "wshobson-agents/wcag-audit-patterns"
     ]
   },
   "sources": [
     {
       "source": "agentskills",
       "candidates": 100,
-      "fetchedAt": "2026-12-11T21:00:53.953Z"
+      "fetchedAt": "2026-12-12T19:46:44.913Z"
     },
     {
       "source": "github:agent-skills",
-      "candidates": 520,
-      "fetchedAt": "2026-12-11T21:00:53.953Z"
+      "candidates": 522,
+      "fetchedAt": "2026-12-12T19:46:44.913Z"
     },
     {
       "source": "github:ai-agent-skills",
       "candidates": 373,
-      "fetchedAt": "2026-12-11T21:00:53.953Z"
+      "fetchedAt": "2026-12-12T19:46:44.913Z"
     },
     {
       "source": "github:claude-code-skills",
       "candidates": 430,
-      "fetchedAt": "2026-12-11T21:00:53.953Z"
+      "fetchedAt": "2026-12-12T19:46:44.913Z"
     },
     {
       "source": "github:claude-skills",
-      "candidates": 441,
-      "fetchedAt": "2026-12-11T21:00:53.953Z"
+      "candidates": 442,
+      "fetchedAt": "2026-12-12T19:46:44.913Z"
     },
     {
       "source": "github:opencode-skills",
       "candidates": 361,
-      "fetchedAt": "2026-12-11T21:00:53.953Z"
+      "fetchedAt": "2026-12-12T19:46:44.913Z"
     },
     {
       "source": "seeds",
       "candidates": 846,
-      "fetchedAt": "2026-12-11T21:00:53.953Z",
+      "fetchedAt": "2026-12-12T19:46:44.913Z",
       "warnings": [
         "PleasePrompto/notebooklm-skill: archived"
       ]
@@ -125,25 +94,7 @@
     "source seeds: PleasePrompto/notebooklm-skill: archived"
   ],
   "reviewQueue": [
-    "deadinternetstudios-100x-engineer-skill/100x-setup",
-    "deadinternetstudios-100x-engineer-skill/100x-mockup",
-    "deadinternetstudios-100x-engineer-skill/100x-report",
-    "deadinternetstudios-100x-engineer-skill/100x-solo",
-    "deadinternetstudios-100x-engineer-skill/100x-wrapup",
-    "deadinternetstudios-100x-engineer-skill/100x-overnight",
-    "skyfiredao-oh-my-tcmpowers/omtp-analyze-zhengzhuang",
-    "skyfiredao-oh-my-tcmpowers/omtp-core-fxj",
-    "skyfiredao-oh-my-tcmpowers/omtp-core-yyd",
-    "deadinternetstudios-100x-engineer-skill/100x-adhd",
-    "deadinternetstudios-100x-engineer-skill/100x-bakeoff",
-    "deadinternetstudios-100x-engineer-skill/100x-continue",
-    "deadinternetstudios-100x-engineer-skill/100x-grind",
-    "deadinternetstudios-100x-engineer-skill/100x-judge",
-    "deadinternetstudios-100x-engineer-skill/100x-status",
-    "skyfiredao-oh-my-tcmpowers/omtp-analyze-fangji",
-    "skyfiredao-oh-my-tcmpowers/omtp-analyze-maizhen",
-    "skyfiredao-oh-my-tcmpowers/omtp-analyze-zhenjiu",
-    "skyfiredao-oh-my-tcmpowers/omtp-core-zj",
-    "skyfiredao-oh-my-tcmpowers/omtp-rules-bzl"
+    "dietrichgebert-ponytail/ponytail-task-to-pr",
+    "google-elephant-goldfish-model/egm"
   ]
 }
