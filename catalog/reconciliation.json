@@ -1,90 +1,123 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-12T19:46:44.913Z",
+  "generatedAt": "2026-12-13T19:13:01.624Z",
   "totals": {
-    "previous": 2138,
-    "current": 2140,
+    "previous": 2140,
+    "current": 2125,
     "added": [
-      "dietrichgebert-ponytail/ponytail-task-to-pr",
-      "google-elephant-goldfish-model/egm"
+      "blader-humanizer/humanizer",
+      "laravel-boost/review-boost"
     ],
-    "removed": [],
+    "removed": [
+      "skyfiredao-oh-my-tcmpowers/omtp-analyze-fangji",
+      "skyfiredao-oh-my-tcmpowers/omtp-analyze-maizhen",
+      "skyfiredao-oh-my-tcmpowers/omtp-analyze-zhengzhuang",
+      "skyfiredao-oh-my-tcmpowers/omtp-analyze-zhenjiu",
+      "skyfiredao-oh-my-tcmpowers/omtp-core-bzl",
+      "skyfiredao-oh-my-tcmpowers/omtp-core-fxj",
+      "skyfiredao-oh-my-tcmpowers/omtp-core-yyd",
+      "skyfiredao-oh-my-tcmpowers/omtp-core-zj",
+      "skyfiredao-oh-my-tcmpowers/omtp-rules-bzl",
+      "skyfiredao-oh-my-tcmpowers/omtp-rules-fxj1xz",
+      "skyfiredao-oh-my-tcmpowers/omtp-rules-fxj2d6s",
+      "skyfiredao-oh-my-tcmpowers/omtp-rules-fxj5z",
+      "skyfiredao-oh-my-tcmpowers/omtp-rules-sanjiao",
+      "skyfiredao-oh-my-tcmpowers/omtp-rules-wei-qi-ying-xue",
+      "skyfiredao-oh-my-tcmpowers/omtp-rules-yyd",
+      "skyfiredao-oh-my-tcmpowers/omtp-rules-ziwu-liuzhu",
+      "skyfiredao-oh-my-tcmpowers/omtp-rules-zj"
+    ],
     "changed": [
-      "cherryhq-cherry-studio/cherry-settings-ui",
-      "dietrichgebert-ponytail/ponytail-help",
-      "dietrichgebert-ponytail/ponytail-review",
-      "garrytan-gstack/autoplan",
-      "garrytan-gstack/benchmark",
-      "garrytan-gstack/canary",
-      "garrytan-gstack/careful",
-      "garrytan-gstack/codex",
-      "garrytan-gstack/design-consultation",
-      "garrytan-gstack/design-review",
-      "garrytan-gstack/design-taste",
-      "google-elephant-goldfish-model/egm-brainstorm",
-      "google-elephant-goldfish-model/egm-in-chat",
-      "google-elephant-goldfish-model/egm-review",
-      "google-elephant-goldfish-model/egm-review-loop",
-      "mattpocock-skills/wayfinder",
-      "nanocoai-nanoclaw/add-codex",
-      "obra-superpowers/brainstorming",
-      "obra-superpowers/diagnosing-superpowers",
-      "obra-superpowers/executing-plans",
-      "obra-superpowers/finishing-a-development-branch",
-      "obra-superpowers/requesting-code-review",
-      "obra-superpowers/subagent-driven-development",
-      "obra-superpowers/systematic-debugging",
-      "obra-superpowers/using-git-worktrees",
-      "obra-superpowers/writing-plans",
-      "obra-superpowers/writing-skills",
-      "obra/brainstorming",
-      "othmanadi-planning-with-files/planning-with-files",
-      "othmanadi-planning-with-files/planning-with-files-ar",
-      "othmanadi-planning-with-files/planning-with-files-de",
-      "othmanadi-planning-with-files/planning-with-files-es",
-      "othmanadi-planning-with-files/planning-with-files-zh",
-      "othmanadi-planning-with-files/planning-with-files-zht",
-      "sickn33/mobile-design",
-      "simoneavogadro-android-reverse-engineering-skill/android-reverse-engineering",
-      "tt-a1i-archify/archify-pr",
-      "wshobson-agents/wcag-audit-patterns"
+      "agricidaniel-claude-seo/seo-agentic",
+      "agricidaniel-claude-seo/seo-audit",
+      "agricidaniel-claude-seo/seo-cluster",
+      "agricidaniel-claude-seo/seo-posthog",
+      "deadinternetstudios-100x-engineer-skill/100x",
+      "emilkowalski-skills/animate",
+      "emilkowalski-skills/animate-expo",
+      "emilkowalski-skills/animation-performance",
+      "emilkowalski-skills/animation-vocabulary",
+      "emilkowalski-skills/apple-design",
+      "emilkowalski-skills/ask-emil",
+      "emilkowalski-skills/ask-sonner",
+      "emilkowalski-skills/break-ui",
+      "emilkowalski-skills/choreograph",
+      "emilkowalski-skills/emil-design-eng",
+      "emilkowalski-skills/find-animation-opportunities",
+      "emilkowalski-skills/fix-layout-shift",
+      "emilkowalski-skills/gestures",
+      "emilkowalski-skills/improve-animations",
+      "emilkowalski-skills/interrupt-ui",
+      "emilkowalski-skills/learn-taste",
+      "emilkowalski-skills/mobile-native",
+      "emilkowalski-skills/pick-ui-library",
+      "emilkowalski-skills/prototype",
+      "emilkowalski-skills/remove-animations",
+      "garrytan-gstack/build-check",
+      "garrytan-gstack/captain",
+      "garrytan-gstack/gstack",
+      "imbad0202-academic-research-skills/academic-paper",
+      "imbad0202-academic-research-skills/academic-paper-reviewer",
+      "imbad0202-academic-research-skills/academic-pipeline",
+      "imbad0202-academic-research-skills/deep-research",
+      "imbad0202-academic-research-skills/sr-screener",
+      "sickn33-agentic-awesome-skills/fixing-accessibility",
+      "sickn33-agentic-awesome-skills/playwright-skill",
+      "sickn33-agentic-awesome-skills/screen-reader-testing",
+      "sickn33-agentic-awesome-skills/ui-a11y",
+      "sickn33-agentic-awesome-skills/webapp-testing",
+      "sickn33-antigravity-awesome-skills/airtable-automation",
+      "sickn33-antigravity-awesome-skills/analytics-product",
+      "sickn33-antigravity-awesome-skills/backend-dev-guidelines",
+      "sickn33-antigravity-awesome-skills/fixing-accessibility",
+      "sickn33-antigravity-awesome-skills/mcp-builder",
+      "sickn33-antigravity-awesome-skills/playwright-skill",
+      "sickn33-antigravity-awesome-skills/prompt-engineering",
+      "sickn33-antigravity-awesome-skills/screen-reader-testing",
+      "sickn33-antigravity-awesome-skills/ui-a11y",
+      "sickn33-antigravity-awesome-skills/webapp-testing",
+      "taxueseek-plugin-fast-adapt/adapt",
+      "taxueseek-plugin-fast-adapt/build",
+      "taxueseek-plugin-fast-adapt/diagnose",
+      "taxueseek-plugin-fast-adapt/review",
+      "zenstory-ai-oh-story-claudecode/story-deslop"
     ]
   },
   "sources": [
     {
       "source": "agentskills",
       "candidates": 100,
-      "fetchedAt": "2026-12-12T19:46:44.913Z"
+      "fetchedAt": "2026-12-13T19:13:01.624Z"
     },
     {
       "source": "github:agent-skills",
-      "candidates": 522,
-      "fetchedAt": "2026-12-12T19:46:44.913Z"
+      "candidates": 523,
+      "fetchedAt": "2026-12-13T19:13:01.624Z"
     },
     {
       "source": "github:ai-agent-skills",
       "candidates": 373,
-      "fetchedAt": "2026-12-12T19:46:44.913Z"
+      "fetchedAt": "2026-12-13T19:13:01.624Z"
     },
     {
       "source": "github:claude-code-skills",
       "candidates": 430,
-      "fetchedAt": "2026-12-12T19:46:44.913Z"
+      "fetchedAt": "2026-12-13T19:13:01.624Z"
     },
     {
       "source": "github:claude-skills",
       "candidates": 442,
-      "fetchedAt": "2026-12-12T19:46:44.913Z"
+      "fetchedAt": "2026-12-13T19:13:01.624Z"
     },
     {
       "source": "github:opencode-skills",
-      "candidates": 361,
-      "fetchedAt": "2026-12-12T19:46:44.913Z"
+      "candidates": 345,
+      "fetchedAt": "2026-12-13T19:13:01.624Z"
     },
     {
       "source": "seeds",
-      "candidates": 846,
-      "fetchedAt": "2026-12-12T19:46:44.913Z",
+      "candidates": 847,
+      "fetchedAt": "2026-12-13T19:13:01.624Z",
       "warnings": [
         "PleasePrompto/notebooklm-skill: archived"
       ]
@@ -94,7 +127,7 @@
     "source seeds: PleasePrompto/notebooklm-skill: archived"
   ],
   "reviewQueue": [
-    "dietrichgebert-ponytail/ponytail-task-to-pr",
-    "google-elephant-goldfish-model/egm"
+    "laravel-boost/review-boost",
+    "blader-humanizer/humanizer"
   ]
 }
