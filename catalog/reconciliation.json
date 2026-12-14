@@ -1,123 +1,107 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-13T19:13:01.624Z",
+  "generatedAt": "2026-12-14T21:04:02.819Z",
   "totals": {
-    "previous": 2140,
-    "current": 2125,
+    "previous": 2125,
+    "current": 2124,
     "added": [
-      "blader-humanizer/humanizer",
-      "laravel-boost/review-boost"
+      "coupler-io-skills/custom-dashboards",
+      "heygen-com-hyperframes/agent-wrapped",
+      "thedotmack-claude-mem/2026"
     ],
     "removed": [
-      "skyfiredao-oh-my-tcmpowers/omtp-analyze-fangji",
-      "skyfiredao-oh-my-tcmpowers/omtp-analyze-maizhen",
-      "skyfiredao-oh-my-tcmpowers/omtp-analyze-zhengzhuang",
-      "skyfiredao-oh-my-tcmpowers/omtp-analyze-zhenjiu",
-      "skyfiredao-oh-my-tcmpowers/omtp-core-bzl",
-      "skyfiredao-oh-my-tcmpowers/omtp-core-fxj",
-      "skyfiredao-oh-my-tcmpowers/omtp-core-yyd",
-      "skyfiredao-oh-my-tcmpowers/omtp-core-zj",
-      "skyfiredao-oh-my-tcmpowers/omtp-rules-bzl",
-      "skyfiredao-oh-my-tcmpowers/omtp-rules-fxj1xz",
-      "skyfiredao-oh-my-tcmpowers/omtp-rules-fxj2d6s",
-      "skyfiredao-oh-my-tcmpowers/omtp-rules-fxj5z",
-      "skyfiredao-oh-my-tcmpowers/omtp-rules-sanjiao",
-      "skyfiredao-oh-my-tcmpowers/omtp-rules-wei-qi-ying-xue",
-      "skyfiredao-oh-my-tcmpowers/omtp-rules-yyd",
-      "skyfiredao-oh-my-tcmpowers/omtp-rules-ziwu-liuzhu",
-      "skyfiredao-oh-my-tcmpowers/omtp-rules-zj"
+      "coupler-io-skills/shopify-sales-by-country-and-market",
+      "mattpocock-skills/setup-pre-commit",
+      "thedotmack-claude-mem/backup-setup",
+      "wenyuchiou-awesome-agentic-ai-zh/tool-calling-tutor"
     ],
     "changed": [
-      "agricidaniel-claude-seo/seo-agentic",
-      "agricidaniel-claude-seo/seo-audit",
-      "agricidaniel-claude-seo/seo-cluster",
-      "agricidaniel-claude-seo/seo-posthog",
-      "deadinternetstudios-100x-engineer-skill/100x",
-      "emilkowalski-skills/animate",
-      "emilkowalski-skills/animate-expo",
-      "emilkowalski-skills/animation-performance",
-      "emilkowalski-skills/animation-vocabulary",
-      "emilkowalski-skills/apple-design",
-      "emilkowalski-skills/ask-emil",
-      "emilkowalski-skills/ask-sonner",
-      "emilkowalski-skills/break-ui",
-      "emilkowalski-skills/choreograph",
-      "emilkowalski-skills/emil-design-eng",
-      "emilkowalski-skills/find-animation-opportunities",
-      "emilkowalski-skills/fix-layout-shift",
-      "emilkowalski-skills/gestures",
-      "emilkowalski-skills/improve-animations",
-      "emilkowalski-skills/interrupt-ui",
-      "emilkowalski-skills/learn-taste",
-      "emilkowalski-skills/mobile-native",
-      "emilkowalski-skills/pick-ui-library",
-      "emilkowalski-skills/prototype",
-      "emilkowalski-skills/remove-animations",
-      "garrytan-gstack/build-check",
-      "garrytan-gstack/captain",
+      "alibaba-open-code-review/open-code-review",
+      "coreyhaines31-marketingskills/ai-seo",
+      "coreyhaines31-marketingskills/churn-prevention",
+      "coreyhaines31-marketingskills/competitors",
+      "coreyhaines31-marketingskills/copy-editing",
+      "coreyhaines31-marketingskills/directory-submissions",
       "garrytan-gstack/gstack",
+      "github-awesome-copilot/adobe-illustrator-integrations",
+      "github-awesome-copilot/agent-supply-chain",
+      "heygen-com-hyperframes/hyperframes",
       "imbad0202-academic-research-skills/academic-paper",
-      "imbad0202-academic-research-skills/academic-paper-reviewer",
-      "imbad0202-academic-research-skills/academic-pipeline",
-      "imbad0202-academic-research-skills/deep-research",
-      "imbad0202-academic-research-skills/sr-screener",
-      "sickn33-agentic-awesome-skills/fixing-accessibility",
-      "sickn33-agentic-awesome-skills/playwright-skill",
-      "sickn33-agentic-awesome-skills/screen-reader-testing",
-      "sickn33-agentic-awesome-skills/ui-a11y",
-      "sickn33-agentic-awesome-skills/webapp-testing",
-      "sickn33-antigravity-awesome-skills/airtable-automation",
-      "sickn33-antigravity-awesome-skills/analytics-product",
-      "sickn33-antigravity-awesome-skills/backend-dev-guidelines",
-      "sickn33-antigravity-awesome-skills/fixing-accessibility",
-      "sickn33-antigravity-awesome-skills/mcp-builder",
-      "sickn33-antigravity-awesome-skills/playwright-skill",
-      "sickn33-antigravity-awesome-skills/prompt-engineering",
-      "sickn33-antigravity-awesome-skills/screen-reader-testing",
-      "sickn33-antigravity-awesome-skills/ui-a11y",
-      "sickn33-antigravity-awesome-skills/webapp-testing",
+      "mattpocock-skills/code-review",
+      "mattpocock-skills/improve-codebase-architecture",
+      "mattpocock-skills/setup-matt-pocock-skills",
+      "mattpocock-skills/teach",
+      "metabase/typescript-review",
+      "morluto-rea/reverse-engineer-anything",
+      "neondatabase-agent-skills/neon",
+      "neondatabase-agent-skills/neon-realtime",
+      "obsidianmd-obsidian-skills/knap",
+      "obsidianmd-obsidian-skills/obsidian-bases",
+      "obsidianmd-obsidian-skills/obsidian-cli",
+      "obsidianmd-obsidian-skills/obsidian-headless",
+      "obsidianmd-obsidian-skills/obsidian-markdown",
+      "rebelytics-one-skill-to-rule-them-all/task-observer",
+      "remotion-dev-skills/remotion-best-practices",
+      "remotion-dev-skills/remotion-captions",
+      "remotion-dev-skills/remotion-create",
+      "remotion-dev-skills/remotion-docs",
+      "remotion-dev-skills/remotion-elements",
+      "remotion-dev-skills/remotion-interactivity",
+      "remotion-dev-skills/remotion-license",
+      "remotion-dev-skills/remotion-maps",
+      "remotion-dev-skills/remotion-markup",
+      "remotion-dev-skills/remotion-multimedia",
+      "remotion-dev-skills/remotion-render",
+      "remotion-dev-skills/remotion-saas",
+      "remotion-dev-skills/remotion-studio",
+      "remotion-dev-skills/remotion-upgrade",
       "taxueseek-plugin-fast-adapt/adapt",
-      "taxueseek-plugin-fast-adapt/build",
-      "taxueseek-plugin-fast-adapt/diagnose",
-      "taxueseek-plugin-fast-adapt/review",
-      "zenstory-ai-oh-story-claudecode/story-deslop"
+      "thedotmack-claude-mem/community-sweep",
+      "topoteretes-cognee/cognee-forget",
+      "topoteretes-cognee/cognee-improve-sessions",
+      "topoteretes-cognee/cognee-ingestion",
+      "topoteretes-cognee/cognee-install",
+      "topoteretes-cognee/cognee-recall",
+      "wanshuiyin-auto-claude-code-research-in-sleep/auto-review-loop",
+      "zenstory-ai-oh-story-claudecode/story-long-write",
+      "zenstory-ai-oh-story-claudecode/story-short-write"
     ]
   },
   "sources": [
     {
       "source": "agentskills",
       "candidates": 100,
-      "fetchedAt": "2026-12-13T19:13:01.624Z"
+      "fetchedAt": "2026-12-14T21:04:02.819Z"
     },
     {
       "source": "github:agent-skills",
       "candidates": 523,
-      "fetchedAt": "2026-12-13T19:13:01.624Z"
+      "fetchedAt": "2026-12-14T21:04:02.819Z"
     },
     {
       "source": "github:ai-agent-skills",
       "candidates": 373,
-      "fetchedAt": "2026-12-13T19:13:01.624Z"
+      "fetchedAt": "2026-12-14T21:04:02.819Z"
     },
     {
       "source": "github:claude-code-skills",
       "candidates": 430,
-      "fetchedAt": "2026-12-13T19:13:01.624Z"
+      "fetchedAt": "2026-12-14T21:04:02.819Z"
     },
     {
       "source": "github:claude-skills",
-      "candidates": 442,
-      "fetchedAt": "2026-12-13T19:13:01.624Z"
+      "candidates": 441,
+      "fetchedAt": "2026-12-14T21:04:02.819Z"
     },
     {
       "source": "github:opencode-skills",
       "candidates": 345,
-      "fetchedAt": "2026-12-13T19:13:01.624Z"
+      "fetchedAt": "2026-12-14T21:04:02.819Z"
     },
     {
       "source": "seeds",
       "candidates": 847,
-      "fetchedAt": "2026-12-13T19:13:01.624Z",
+      "fetchedAt": "2026-12-14T21:04:02.819Z",
       "warnings": [
         "PleasePrompto/notebooklm-skill: archived"
       ]
@@ -127,7 +111,8 @@
     "source seeds: PleasePrompto/notebooklm-skill: archived"
   ],
   "reviewQueue": [
-    "laravel-boost/review-boost",
-    "blader-humanizer/humanizer"
+    "heygen-com-hyperframes/agent-wrapped",
+    "coupler-io-skills/custom-dashboards",
+    "thedotmack-claude-mem/2026"
   ]
 }
