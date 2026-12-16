@@ -1,15 +1,17 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-16T00:29:20.648Z",
+  "generatedAt": "2026-12-16T15:29:19.072Z",
   "totals": {
-    "previous": 2124,
+    "previous": 2107,
     "current": 2107,
-    "added": [
-      "agricidaniel-claude-seo/seo-drift",
-      "agricidaniel-claude-seo/seo-ecommerce",
-      "agricidaniel-claude-seo/seo-flow",
-      "elementalsouls-claude-bughunter/exploit-research",
-      "elementalsouls-claude-bughunter/grill-me",
+    "added": [],
+    "removed": [],
+    "changed": [
+      "career-ops-hq-career-ops/career-ops",
+      "cherryhq-cherry-studio/gh-attach",
+      "cherryhq-cherry-studio/gh-create-pr",
+      "cherryhq-cherry-studio/gh-pr-review",
+      "cherryhq-cherry-studio/verification",
       "knowifylab-understand-anything/understand",
       "knowifylab-understand-anything/understand-chat",
       "knowifylab-understand-anything/understand-dashboard",
@@ -20,148 +22,51 @@
       "knowifylab-understand-anything/understand-knowledge",
       "knowifylab-understand-anything/understand-onboard",
       "knowifylab-understand-anything/understand-publish",
-      "mattpocock-skills/ea",
-      "simoneavogadro-android-reverse-engineering-skill/ad-analysis",
-      "simoneavogadro-android-reverse-engineering-skill/sdk-neutralizer",
-      "simoneavogadro-android-reverse-engineering-skill/tracker-analysis"
-    ],
-    "removed": [
-      "agricidaniel-claude-seo/seo-ahrefs",
-      "agricidaniel-claude-seo/seo-profound",
-      "agricidaniel-claude-seo/seo-seranking",
-      "egonex-ai-understand-anything/understand",
-      "egonex-ai-understand-anything/understand-chat",
-      "egonex-ai-understand-anything/understand-dashboard",
-      "egonex-ai-understand-anything/understand-diff",
-      "egonex-ai-understand-anything/understand-domain",
-      "egonex-ai-understand-anything/understand-explain",
-      "egonex-ai-understand-anything/understand-figma",
-      "egonex-ai-understand-anything/understand-knowledge",
-      "egonex-ai-understand-anything/understand-onboard",
-      "elementalsouls-claude-bughunter/hunt-clickjacking",
-      "elementalsouls-claude-bughunter/hunt-cloud-misconfig",
-      "mattpocock-skills/chief-of-staff",
-      "nledford-engineering-review-board/adversarial-review",
-      "nledford-engineering-review-board/api-design",
-      "nledford-engineering-review-board/architecture-review",
-      "nledford-engineering-review-board/behavior-driven-development",
-      "nledford-engineering-review-board/brainstorming",
-      "nledford-engineering-review-board/ci-release-engineering",
-      "nledford-engineering-review-board/clean-architecture",
-      "nledford-engineering-review-board/code-review",
-      "nledford-engineering-review-board/container-engineering",
-      "nledford-engineering-review-board/create-agent-skill",
-      "nledford-engineering-review-board/csharp-dotnet-engineering",
-      "nledford-engineering-review-board/css-scss-styling",
-      "nledford-engineering-review-board/data-platform-engineering",
-      "nledford-engineering-review-board/dependency-supply-chain-review",
-      "nledford-engineering-review-board/digital-asset-management",
-      "nledford-engineering-review-board/documentation-engineering",
-      "nledford-engineering-review-board/domain-driven-design",
-      "nledford-engineering-review-board/domain-modeling",
-      "nledford-engineering-review-board/donsetch-web-research",
-      "nledford-engineering-review-board/gherkin",
-      "thedotmack-claude-mem/babysit"
-    ],
-    "changed": [
-      "agricidaniel-claude-seo/seo-agentic",
-      "agricidaniel-claude-seo/seo-audit",
-      "agricidaniel-claude-seo/seo-backlinks",
-      "agricidaniel-claude-seo/seo-bing",
-      "agricidaniel-claude-seo/seo-cluster",
-      "agricidaniel-claude-seo/seo-competitor-pages",
-      "agricidaniel-claude-seo/seo-content",
-      "agricidaniel-claude-seo/seo-content-brief",
-      "agricidaniel-claude-seo/seo-dataforseo",
-      "agricidaniel-claude-seo/seo-firecrawl",
-      "agricidaniel-claude-seo/seo-image-gen",
-      "agricidaniel-claude-seo/seo-matomo",
-      "agricidaniel-claude-seo/seo-posthog",
-      "agricidaniel-claude-seo/seo-shopify",
-      "agricidaniel-claude-seo/seo-unlighthouse",
-      "elementalsouls-claude-bughunter/hunt-auth-bypass",
-      "garrytan-gstack/benchmark",
-      "garrytan-gstack/canary",
-      "garrytan-gstack/design-consultation",
-      "garrytan-gstack/design-review",
-      "garrytan-gstack/design-taste",
-      "google-labs-code-stitch-skills/generate-design",
-      "google-labs-code-stitch-skills/react-components",
-      "google-labs-code-stitch-skills/react-native",
-      "google-labs-code-stitch-skills/remotion",
-      "heygen-com-hyperframes/hyperframes",
-      "imbad0202-academic-research-skills/academic-paper",
-      "ljagiello-ctf-skills/ctf-crypto",
-      "ljagiello-ctf-skills/ctf-forensics",
-      "ljagiello-ctf-skills/ctf-misc",
-      "mattpocock-skills/implement",
-      "othmanadi-planning-with-files/planning-with-files",
-      "othmanadi-planning-with-files/planning-with-files-ar",
-      "othmanadi-planning-with-files/planning-with-files-de",
-      "othmanadi-planning-with-files/planning-with-files-es",
-      "othmanadi-planning-with-files/planning-with-files-zh",
-      "othmanadi-planning-with-files/planning-with-files-zht",
-      "pbakaus-impeccable/impeccable",
-      "prisma-skills/prisma-compute",
-      "simoneavogadro-android-reverse-engineering-skill/android-reverse-engineering",
-      "thedotmack-claude-mem/2026",
-      "topoteretes-cognee/cognee-improve-sessions",
-      "topoteretes-cognee/cognee-recall",
-      "vercel-labs-skills/find-skills",
-      "wanshuiyin-auto-claude-code-research-in-sleep/citation-audit",
-      "yusufkaraaslan-skill-seekers/skill-seekers",
-      "zenstory-ai-drama-skills/short-drama",
-      "zenstory-ai-drama-skills/short-drama-video-prompts",
-      "zenstory-ai-oh-story-claudecode/story",
-      "zenstory-ai-oh-story-claudecode/story-cover",
-      "zenstory-ai-oh-story-claudecode/story-deslop",
-      "zenstory-ai-oh-story-claudecode/story-import",
-      "zenstory-ai-oh-story-claudecode/story-long-analyze",
-      "zenstory-ai-oh-story-claudecode/story-long-scan",
-      "zenstory-ai-oh-story-claudecode/story-long-write",
-      "zenstory-ai-oh-story-claudecode/story-publish",
-      "zenstory-ai-oh-story-claudecode/story-review",
-      "zenstory-ai-oh-story-claudecode/story-setup",
-      "zenstory-ai-oh-story-claudecode/story-short-analyze",
-      "zenstory-ai-oh-story-claudecode/story-short-scan",
-      "zenstory-ai-oh-story-claudecode/story-short-write"
+      "latent-spaces-brag/brag-slim",
+      "mattpocock-skills/setup-matt-pocock-skills",
+      "morluto-rea/reverse-engineer-anything",
+      "nextlevelbuilder-ui-ux-pro-max-skill/design",
+      "santifer-career-ops/career-ops",
+      "zenstory-ai-drama-skills/short-drama-image-prompts",
+      "zenstory-ai-drama-skills/short-drama-produce",
+      "zenstory-ai-drama-skills/short-drama-storyboard"
     ]
   },
   "sources": [
     {
       "source": "agentskills",
       "candidates": 100,
-      "fetchedAt": "2026-12-16T00:29:20.648Z"
+      "fetchedAt": "2026-12-16T15:29:19.072Z"
     },
     {
       "source": "github:agent-skills",
       "candidates": 523,
-      "fetchedAt": "2026-12-16T00:29:20.648Z"
+      "fetchedAt": "2026-12-16T15:29:19.072Z"
     },
     {
       "source": "github:ai-agent-skills",
       "candidates": 353,
-      "fetchedAt": "2026-12-16T00:29:20.648Z"
+      "fetchedAt": "2026-12-16T15:29:19.072Z"
     },
     {
       "source": "github:claude-code-skills",
       "candidates": 430,
-      "fetchedAt": "2026-12-16T00:29:20.648Z"
+      "fetchedAt": "2026-12-16T15:29:19.072Z"
     },
     {
       "source": "github:claude-skills",
       "candidates": 442,
-      "fetchedAt": "2026-12-16T00:29:20.648Z"
+      "fetchedAt": "2026-12-16T15:29:19.072Z"
     },
     {
       "source": "github:opencode-skills",
       "candidates": 346,
-      "fetchedAt": "2026-12-16T00:29:20.648Z"
+      "fetchedAt": "2026-12-16T15:29:19.072Z"
     },
     {
       "source": "seeds",
       "candidates": 850,
-      "fetchedAt": "2026-12-16T00:29:20.648Z",
+      "fetchedAt": "2026-12-16T15:29:19.072Z",
       "warnings": [
         "PleasePrompto/notebooklm-skill: archived"
       ]
@@ -170,22 +75,5 @@
   "gaps": [
     "source seeds: PleasePrompto/notebooklm-skill: archived"
   ],
-  "reviewQueue": [
-    "knowifylab-understand-anything/understand-chat",
-    "knowifylab-understand-anything/understand-diff",
-    "knowifylab-understand-anything/understand-onboard",
-    "knowifylab-understand-anything/understand-explain",
-    "agricidaniel-claude-seo/seo-flow",
-    "knowifylab-understand-anything/understand-figma",
-    "mattpocock-skills/ea",
-    "elementalsouls-claude-bughunter/exploit-research",
-    "knowifylab-understand-anything/understand-publish",
-    "knowifylab-understand-anything/understand-domain",
-    "agricidaniel-claude-seo/seo-drift",
-    "elementalsouls-claude-bughunter/grill-me",
-    "simoneavogadro-android-reverse-engineering-skill/ad-analysis",
-    "simoneavogadro-android-reverse-engineering-skill/tracker-analysis",
-    "knowifylab-understand-anything/understand-dashboard",
-    "agricidaniel-claude-seo/seo-ecommerce"
-  ]
+  "reviewQueue": []
 }
