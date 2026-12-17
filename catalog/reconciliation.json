@@ -1,72 +1,86 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-16T15:29:19.072Z",
+  "generatedAt": "2026-12-17T11:02:39.694Z",
   "totals": {
     "previous": 2107,
     "current": 2107,
-    "added": [],
-    "removed": [],
+    "added": [
+      "garrytan-gstack/complexity-killer"
+    ],
+    "removed": [
+      "garrytan-gstack/design-taste"
+    ],
     "changed": [
-      "career-ops-hq-career-ops/career-ops",
-      "cherryhq-cherry-studio/gh-attach",
-      "cherryhq-cherry-studio/gh-create-pr",
-      "cherryhq-cherry-studio/gh-pr-review",
-      "cherryhq-cherry-studio/verification",
+      "expo-skills/expo-migrate-module",
+      "garrytan-gstack/autoplan",
+      "garrytan-gstack/benchmark",
+      "garrytan-gstack/benchmark-models",
+      "garrytan-gstack/build-check",
+      "garrytan-gstack/canary",
+      "garrytan-gstack/captain",
+      "garrytan-gstack/ci-audit",
+      "garrytan-gstack/codex",
+      "garrytan-gstack/design-consultation",
+      "garrytan-gstack/design-html",
+      "garrytan-gstack/design-motion",
+      "garrytan-gstack/design-review",
+      "garrytan-gstack/design-shotgun",
+      "github-awesome-copilot/create-canvas-extension",
+      "google-labs-code-stitch-skills/design-md",
+      "google-labs-code-stitch-skills/generate-design",
+      "google-labs-code-stitch-skills/remotion",
+      "google-labs-code-stitch-skills/stitch-loop",
       "knowifylab-understand-anything/understand",
-      "knowifylab-understand-anything/understand-chat",
-      "knowifylab-understand-anything/understand-dashboard",
-      "knowifylab-understand-anything/understand-diff",
-      "knowifylab-understand-anything/understand-domain",
-      "knowifylab-understand-anything/understand-explain",
-      "knowifylab-understand-anything/understand-figma",
-      "knowifylab-understand-anything/understand-knowledge",
-      "knowifylab-understand-anything/understand-onboard",
-      "knowifylab-understand-anything/understand-publish",
-      "latent-spaces-brag/brag-slim",
-      "mattpocock-skills/setup-matt-pocock-skills",
-      "morluto-rea/reverse-engineer-anything",
-      "nextlevelbuilder-ui-ux-pro-max-skill/design",
-      "santifer-career-ops/career-ops",
-      "zenstory-ai-drama-skills/short-drama-image-prompts",
-      "zenstory-ai-drama-skills/short-drama-produce",
-      "zenstory-ai-drama-skills/short-drama-storyboard"
+      "ljagiello-ctf-skills/ctf-crypto",
+      "ljagiello-ctf-skills/ctf-similar-search",
+      "mattpocock-skills/wayfinder",
+      "neondatabase-agent-skills/neon",
+      "neondatabase-agent-skills/neon-ai-gateway",
+      "neondatabase-agent-skills/neon-auth",
+      "neondatabase-agent-skills/neon-functions",
+      "neondatabase-agent-skills/neon-object-storage",
+      "neondatabase-agent-skills/neon-postgres",
+      "neondatabase-agent-skills/neon-realtime",
+      "thedotmack-claude-mem/2026",
+      "thedotmack-claude-mem/community-sweep",
+      "yusufkaraaslan-skill-seekers/skill-seekers"
     ]
   },
   "sources": [
     {
       "source": "agentskills",
       "candidates": 100,
-      "fetchedAt": "2026-12-16T15:29:19.072Z"
+      "fetchedAt": "2026-12-17T11:02:39.694Z"
     },
     {
       "source": "github:agent-skills",
       "candidates": 523,
-      "fetchedAt": "2026-12-16T15:29:19.072Z"
+      "fetchedAt": "2026-12-17T11:02:39.694Z"
     },
     {
       "source": "github:ai-agent-skills",
       "candidates": 353,
-      "fetchedAt": "2026-12-16T15:29:19.072Z"
+      "fetchedAt": "2026-12-17T11:02:39.694Z"
     },
     {
       "source": "github:claude-code-skills",
       "candidates": 430,
-      "fetchedAt": "2026-12-16T15:29:19.072Z"
+      "fetchedAt": "2026-12-17T11:02:39.694Z"
     },
     {
       "source": "github:claude-skills",
       "candidates": 442,
-      "fetchedAt": "2026-12-16T15:29:19.072Z"
+      "fetchedAt": "2026-12-17T11:02:39.694Z"
     },
     {
       "source": "github:opencode-skills",
       "candidates": 346,
-      "fetchedAt": "2026-12-16T15:29:19.072Z"
+      "fetchedAt": "2026-12-17T11:02:39.694Z"
     },
     {
       "source": "seeds",
       "candidates": 850,
-      "fetchedAt": "2026-12-16T15:29:19.072Z",
+      "fetchedAt": "2026-12-17T11:02:39.694Z",
       "warnings": [
         "PleasePrompto/notebooklm-skill: archived"
       ]
@@ -75,5 +89,7 @@
   "gaps": [
     "source seeds: PleasePrompto/notebooklm-skill: archived"
   ],
-  "reviewQueue": []
+  "reviewQueue": [
+    "garrytan-gstack/complexity-killer"
+  ]
 }
