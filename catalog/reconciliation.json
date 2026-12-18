@@ -1,86 +1,127 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-17T11:02:39.694Z",
+  "generatedAt": "2026-12-18T10:38:55.639Z",
   "totals": {
     "previous": 2107,
-    "current": 2107,
+    "current": 2126,
     "added": [
-      "garrytan-gstack/complexity-killer"
+      "av-skills/prime",
+      "leonxlnx-taste-skill/brand-mark",
+      "leonxlnx-taste-skill/character",
+      "leonxlnx-taste-skill/data-picture",
+      "leonxlnx-taste-skill/illustrate",
+      "leonxlnx-taste-skill/image-direction",
+      "leonxlnx-taste-skill/index",
+      "leonxlnx-taste-skill/mascot",
+      "leonxlnx-taste-skill/objects",
+      "leonxlnx-taste-skill/operations",
+      "leonxlnx-taste-skill/photographic",
+      "leonxlnx-taste-skill/print",
+      "leonxlnx-taste-skill/signal",
+      "leonxlnx-taste-skill/space",
+      "leonxlnx-taste-skill/taste-copywriting",
+      "leonxlnx-taste-skill/type",
+      "leonxlnx-taste-skill/workspace",
+      "skyfiredao-oh-my-tcmpowers/omtp-analyze-fangji",
+      "skyfiredao-oh-my-tcmpowers/omtp-analyze-maizhen",
+      "skyfiredao-oh-my-tcmpowers/omtp-analyze-zhengzhuang",
+      "skyfiredao-oh-my-tcmpowers/omtp-analyze-zhenjiu",
+      "skyfiredao-oh-my-tcmpowers/omtp-core-bzl",
+      "skyfiredao-oh-my-tcmpowers/omtp-core-fxj",
+      "skyfiredao-oh-my-tcmpowers/omtp-core-yyd",
+      "skyfiredao-oh-my-tcmpowers/omtp-core-zj",
+      "skyfiredao-oh-my-tcmpowers/omtp-rules-bzl",
+      "skyfiredao-oh-my-tcmpowers/omtp-rules-fxj1xz",
+      "skyfiredao-oh-my-tcmpowers/omtp-rules-fxj2d6s",
+      "skyfiredao-oh-my-tcmpowers/omtp-rules-fxj5z",
+      "skyfiredao-oh-my-tcmpowers/omtp-rules-sanjiao",
+      "skyfiredao-oh-my-tcmpowers/omtp-rules-wei-qi-ying-xue",
+      "skyfiredao-oh-my-tcmpowers/omtp-rules-yyd",
+      "skyfiredao-oh-my-tcmpowers/omtp-rules-ziwu-liuzhu",
+      "skyfiredao-oh-my-tcmpowers/omtp-rules-zj"
     ],
     "removed": [
-      "garrytan-gstack/design-taste"
+      "av-skills/timeboxed-iterating",
+      "it-shelter-labs-research-first-builder/research-first-build",
+      "sanhuang520-ship-it-awesome-chinese-ai-tools/ai-learning-coach",
+      "sanhuang520-ship-it-awesome-chinese-ai-tools/book-digest-cn",
+      "sanhuang520-ship-it-awesome-chinese-ai-tools/bookkeeping-cn",
+      "sanhuang520-ship-it-awesome-chinese-ai-tools/chinese-design-md",
+      "sanhuang520-ship-it-awesome-chinese-ai-tools/chinese-lesson-plan",
+      "sanhuang520-ship-it-awesome-chinese-ai-tools/chinese-typography",
+      "sanhuang520-ship-it-awesome-chinese-ai-tools/chinese-web-themes",
+      "sanhuang520-ship-it-awesome-chinese-ai-tools/chinese-work-report",
+      "sanhuang520-ship-it-awesome-chinese-ai-tools/ecommerce-copywriting",
+      "sanhuang520-ship-it-awesome-chinese-ai-tools/github-readme-cn",
+      "sanhuang520-ship-it-awesome-chinese-ai-tools/guochao-visual-cn",
+      "sanhuang520-ship-it-awesome-chinese-ai-tools/guofeng-threejs",
+      "sanhuang520-ship-it-awesome-chinese-ai-tools/homework-tutor-cn"
     ],
     "changed": [
+      "coreyhaines31-marketingskills/ads",
+      "coupler-io-skills/custom-dashboards",
+      "emilkowalski-skills/ask-emil",
       "expo-skills/expo-migrate-module",
       "garrytan-gstack/autoplan",
-      "garrytan-gstack/benchmark",
-      "garrytan-gstack/benchmark-models",
       "garrytan-gstack/build-check",
-      "garrytan-gstack/canary",
       "garrytan-gstack/captain",
-      "garrytan-gstack/ci-audit",
       "garrytan-gstack/codex",
-      "garrytan-gstack/design-consultation",
-      "garrytan-gstack/design-html",
-      "garrytan-gstack/design-motion",
-      "garrytan-gstack/design-review",
-      "garrytan-gstack/design-shotgun",
-      "github-awesome-copilot/create-canvas-extension",
-      "google-labs-code-stitch-skills/design-md",
-      "google-labs-code-stitch-skills/generate-design",
-      "google-labs-code-stitch-skills/remotion",
-      "google-labs-code-stitch-skills/stitch-loop",
+      "garrytan-gstack/gstack",
+      "google-elephant-goldfish-model/egm",
+      "jeffallan-claude-skills/django-expert",
       "knowifylab-understand-anything/understand",
-      "ljagiello-ctf-skills/ctf-crypto",
-      "ljagiello-ctf-skills/ctf-similar-search",
-      "mattpocock-skills/wayfinder",
+      "knowifylab-understand-anything/understand-publish",
+      "metabase/typescript-review",
+      "morluto-rea/reverse-engineer-anything",
       "neondatabase-agent-skills/neon",
-      "neondatabase-agent-skills/neon-ai-gateway",
       "neondatabase-agent-skills/neon-auth",
       "neondatabase-agent-skills/neon-functions",
-      "neondatabase-agent-skills/neon-object-storage",
       "neondatabase-agent-skills/neon-postgres",
       "neondatabase-agent-skills/neon-realtime",
-      "thedotmack-claude-mem/2026",
-      "thedotmack-claude-mem/community-sweep",
-      "yusufkaraaslan-skill-seekers/skill-seekers"
+      "nextlevelbuilder-ui-ux-pro-max-skill/design",
+      "prisma-skills/prisma-compute",
+      "prisma-skills/prisma-mongodb-upgrade",
+      "prisma-skills/prisma-postgres-setup",
+      "topoteretes-cognee/cognee-docker",
+      "topoteretes-cognee/cognee-integrations",
+      "topoteretes-cognee/cognee-permissions"
     ]
   },
   "sources": [
     {
       "source": "agentskills",
       "candidates": 100,
-      "fetchedAt": "2026-12-17T11:02:39.694Z"
+      "fetchedAt": "2026-12-18T10:38:55.639Z"
     },
     {
       "source": "github:agent-skills",
-      "candidates": 523,
-      "fetchedAt": "2026-12-17T11:02:39.694Z"
+      "candidates": 539,
+      "fetchedAt": "2026-12-18T10:38:55.639Z"
     },
     {
       "source": "github:ai-agent-skills",
-      "candidates": 353,
-      "fetchedAt": "2026-12-17T11:02:39.694Z"
+      "candidates": 340,
+      "fetchedAt": "2026-12-18T10:38:55.639Z"
     },
     {
       "source": "github:claude-code-skills",
       "candidates": 430,
-      "fetchedAt": "2026-12-17T11:02:39.694Z"
+      "fetchedAt": "2026-12-18T10:38:55.639Z"
     },
     {
       "source": "github:claude-skills",
       "candidates": 442,
-      "fetchedAt": "2026-12-17T11:02:39.694Z"
+      "fetchedAt": "2026-12-18T10:38:55.639Z"
     },
     {
       "source": "github:opencode-skills",
-      "candidates": 346,
-      "fetchedAt": "2026-12-17T11:02:39.694Z"
+      "candidates": 362,
+      "fetchedAt": "2026-12-18T10:38:55.639Z"
     },
     {
       "source": "seeds",
-      "candidates": 850,
-      "fetchedAt": "2026-12-17T11:02:39.694Z",
+      "candidates": 866,
+      "fetchedAt": "2026-12-18T10:38:55.639Z",
       "warnings": [
         "PleasePrompto/notebooklm-skill: archived"
       ]
@@ -90,6 +131,25 @@
     "source seeds: PleasePrompto/notebooklm-skill: archived"
   ],
   "reviewQueue": [
-    "garrytan-gstack/complexity-killer"
+    "skyfiredao-oh-my-tcmpowers/omtp-analyze-zhengzhuang",
+    "skyfiredao-oh-my-tcmpowers/omtp-core-fxj",
+    "skyfiredao-oh-my-tcmpowers/omtp-core-yyd",
+    "leonxlnx-taste-skill/taste-copywriting",
+    "av-skills/prime",
+    "skyfiredao-oh-my-tcmpowers/omtp-analyze-fangji",
+    "skyfiredao-oh-my-tcmpowers/omtp-analyze-maizhen",
+    "skyfiredao-oh-my-tcmpowers/omtp-analyze-zhenjiu",
+    "skyfiredao-oh-my-tcmpowers/omtp-core-zj",
+    "skyfiredao-oh-my-tcmpowers/omtp-rules-bzl",
+    "skyfiredao-oh-my-tcmpowers/omtp-rules-fxj1xz",
+    "skyfiredao-oh-my-tcmpowers/omtp-rules-fxj5z",
+    "skyfiredao-oh-my-tcmpowers/omtp-rules-sanjiao",
+    "skyfiredao-oh-my-tcmpowers/omtp-rules-wei-qi-ying-xue",
+    "skyfiredao-oh-my-tcmpowers/omtp-rules-yyd",
+    "skyfiredao-oh-my-tcmpowers/omtp-rules-zj",
+    "leonxlnx-taste-skill/brand-mark",
+    "leonxlnx-taste-skill/data-picture",
+    "leonxlnx-taste-skill/illustrate",
+    "leonxlnx-taste-skill/mascot"
   ]
 }
