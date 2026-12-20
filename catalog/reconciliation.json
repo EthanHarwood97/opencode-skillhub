@@ -1,115 +1,65 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-19T10:09:02.181Z",
+  "generatedAt": "2026-12-20T10:14:38.745Z",
   "totals": {
     "previous": 2126,
-    "current": 2126,
+    "current": 2127,
     "added": [
-      "microsoft-azure-skills/azure-device-provisioning-onboarding",
-      "thedotmack-claude-mem/memory"
+      "citrolabs-ego-lite/ego-browser",
+      "citrolabs-ego-lite/ego-lite-simplify"
     ],
     "removed": [
-      "alexander-danilenko-cortex-claude-code-plugins/react",
-      "microsoft-azure-skills/azure-messaging"
+      "opensite-ai-opensite-skills/aws-messaging-and-streaming"
     ],
     "changed": [
-      "alexander-danilenko-cortex-claude-code-plugins/conventions",
-      "alexander-danilenko-cortex-claude-code-plugins/qa-scope",
-      "coupler-io-skills/create-dataflow",
-      "coupler-io-skills/custom-dashboards",
-      "coupler-io-skills/ecom-analytics",
-      "coupler-io-skills/generate-data-set-context",
-      "coupler-io-skills/get-started",
-      "coupler-io-skills/google-ads-custom-gaql",
-      "coupler-io-skills/refine-prompt",
-      "deadinternetstudios-100x-engineer-skill/100x",
-      "deadinternetstudios-100x-engineer-skill/100x-adhd",
-      "deadinternetstudios-100x-engineer-skill/100x-bakeoff",
-      "deadinternetstudios-100x-engineer-skill/100x-continue",
-      "deadinternetstudios-100x-engineer-skill/100x-grind",
-      "deadinternetstudios-100x-engineer-skill/100x-judge",
-      "deadinternetstudios-100x-engineer-skill/100x-mockup",
-      "deadinternetstudios-100x-engineer-skill/100x-overnight",
-      "deadinternetstudios-100x-engineer-skill/100x-report",
-      "deadinternetstudios-100x-engineer-skill/100x-setup",
-      "deadinternetstudios-100x-engineer-skill/100x-solo",
-      "deadinternetstudios-100x-engineer-skill/100x-status",
-      "deadinternetstudios-100x-engineer-skill/100x-wrapup",
-      "fabricioctelles-skills/agent-ready-cloudflare",
-      "google-agents-cli/google-agents-cli-adk-code",
-      "google-agents-cli/google-agents-cli-deploy",
-      "google-agents-cli/google-agents-cli-eval",
-      "google-agents-cli/google-agents-cli-observability",
-      "google-agents-cli/google-agents-cli-publish",
-      "google-agents-cli/google-agents-cli-scaffold",
-      "google-agents-cli/google-agents-cli-workflow",
-      "google-elephant-goldfish-model/egm-review",
-      "google-elephant-goldfish-model/egm-review-loop",
-      "heygen-com-hyperframes/changelog-video",
-      "heygen-com-hyperframes/hyperframes",
-      "imbad0202-academic-research-skills/academic-paper",
-      "imbad0202-academic-research-skills/sr-screener",
-      "othmanadi-planning-with-files/planning-with-files",
-      "othmanadi-planning-with-files/planning-with-files-ar",
-      "othmanadi-planning-with-files/planning-with-files-de",
-      "othmanadi-planning-with-files/planning-with-files-es",
-      "othmanadi-planning-with-files/planning-with-files-zh",
-      "othmanadi-planning-with-files/planning-with-files-zht",
-      "rebelytics-one-skill-to-rule-them-all/task-observer",
-      "taxueseek-plugin-fast-adapt/adapt",
-      "taxueseek-plugin-fast-adapt/build",
-      "topoteretes-cognee/cognee-ingestion",
-      "topoteretes-cognee/cognee-migrations",
-      "topoteretes-cognee/cognee-performance",
-      "tt-a1i-archify/archify-pr",
-      "tt-a1i-archify/archify-tuning",
-      "tt-a1i-archify/test-value",
-      "zenstory-ai-oh-story-claudecode/story",
-      "zenstory-ai-oh-story-claudecode/story-deslop",
-      "zenstory-ai-oh-story-claudecode/story-import",
-      "zenstory-ai-oh-story-claudecode/story-long-analyze",
-      "zenstory-ai-oh-story-claudecode/story-long-write",
-      "zenstory-ai-oh-story-claudecode/story-publish",
-      "zenstory-ai-oh-story-claudecode/story-review",
-      "zenstory-ai-oh-story-claudecode/story-setup",
-      "zenstory-ai-oh-story-claudecode/story-short-write"
+      "addyosmani-agent-skills/ci-cd-and-automation",
+      "addyosmani-agent-skills/constraint-driven-development",
+      "addyosmani-agent-skills/deprecation-and-migration",
+      "addyosmani-agent-skills/frontend-ui-engineering",
+      "blader-humanizer/humanizer",
+      "career-ops-hq-career-ops/career-ops",
+      "garrytan-gstack/captain",
+      "garrytan-gstack/careful",
+      "garrytan-gstack/gstack",
+      "morluto-rea/reverse-engineer-anything",
+      "santifer-career-ops/career-ops"
     ]
   },
   "sources": [
     {
       "source": "agentskills",
       "candidates": 100,
-      "fetchedAt": "2026-12-19T10:09:02.181Z"
+      "fetchedAt": "2026-12-20T10:14:38.745Z"
     },
     {
       "source": "github:agent-skills",
-      "candidates": 539,
-      "fetchedAt": "2026-12-19T10:09:02.181Z"
+      "candidates": 524,
+      "fetchedAt": "2026-12-20T10:14:38.745Z"
     },
     {
       "source": "github:ai-agent-skills",
       "candidates": 340,
-      "fetchedAt": "2026-12-19T10:09:02.181Z"
+      "fetchedAt": "2026-12-20T10:14:38.745Z"
     },
     {
       "source": "github:claude-code-skills",
       "candidates": 430,
-      "fetchedAt": "2026-12-19T10:09:02.181Z"
+      "fetchedAt": "2026-12-20T10:14:38.745Z"
     },
     {
       "source": "github:claude-skills",
-      "candidates": 442,
-      "fetchedAt": "2026-12-19T10:09:02.181Z"
+      "candidates": 428,
+      "fetchedAt": "2026-12-20T10:14:38.745Z"
     },
     {
       "source": "github:opencode-skills",
       "candidates": 362,
-      "fetchedAt": "2026-12-19T10:09:02.181Z"
+      "fetchedAt": "2026-12-20T10:14:38.745Z"
     },
     {
       "source": "seeds",
       "candidates": 866,
-      "fetchedAt": "2026-12-19T10:09:02.181Z",
+      "fetchedAt": "2026-12-20T10:14:38.745Z",
       "warnings": [
         "PleasePrompto/notebooklm-skill: archived"
       ]
@@ -119,7 +69,7 @@
     "source seeds: PleasePrompto/notebooklm-skill: archived"
   ],
   "reviewQueue": [
-    "microsoft-azure-skills/azure-device-provisioning-onboarding",
-    "thedotmack-claude-mem/memory"
+    "citrolabs-ego-lite/ego-lite-simplify",
+    "citrolabs-ego-lite/ego-browser"
   ]
 }
