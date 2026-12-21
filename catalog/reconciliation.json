@@ -1,65 +1,125 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-20T10:14:38.745Z",
+  "generatedAt": "2026-12-21T11:57:51.654Z",
   "totals": {
-    "previous": 2126,
-    "current": 2127,
+    "previous": 2127,
+    "current": 2142,
     "added": [
-      "citrolabs-ego-lite/ego-browser",
-      "citrolabs-ego-lite/ego-lite-simplify"
+      "github-awesome-copilot/3d-printing",
+      "rohitg00-awesome-claude-code-toolkit/accessibility-wcag",
+      "rohitg00-awesome-claude-code-toolkit/agentkit-seo",
+      "rohitg00-awesome-claude-code-toolkit/api-design-patterns",
+      "rohitg00-awesome-claude-code-toolkit/authentication-patterns",
+      "rohitg00-awesome-claude-code-toolkit/aws-cloud-patterns",
+      "rohitg00-awesome-claude-code-toolkit/ci-cd-pipelines",
+      "rohitg00-awesome-claude-code-toolkit/claude-memory-kit",
+      "rohitg00-awesome-claude-code-toolkit/continuous-learning",
+      "rohitg00-awesome-claude-code-toolkit/data-engineering",
+      "rohitg00-awesome-claude-code-toolkit/database-optimization",
+      "rohitg00-awesome-claude-code-toolkit/deep-dive",
+      "rohitg00-awesome-claude-code-toolkit/devops-automation",
+      "rohitg00-awesome-claude-code-toolkit/django-patterns",
+      "rohitg00-awesome-claude-code-toolkit/docker-best-practices",
+      "rohitg00-awesome-claude-code-toolkit/frontend-excellence",
+      "rohitg00-awesome-claude-code-toolkit/git-advanced",
+      "rohitg00-awesome-claude-code-toolkit/golang-idioms",
+      "rohitg00-awesome-claude-code-toolkit/graphql-design",
+      "rohitg00-awesome-claude-code-toolkit/kubernetes-operations",
+      "rohitg00-awesome-claude-code-toolkit/llm-integration",
+      "zenstory-ai-oh-story/browser-cdp",
+      "zenstory-ai-oh-story/story",
+      "zenstory-ai-oh-story/story-cover",
+      "zenstory-ai-oh-story/story-deslop",
+      "zenstory-ai-oh-story/story-import",
+      "zenstory-ai-oh-story/story-long-analyze",
+      "zenstory-ai-oh-story/story-long-scan",
+      "zenstory-ai-oh-story/story-long-write",
+      "zenstory-ai-oh-story/story-publish",
+      "zenstory-ai-oh-story/story-review",
+      "zenstory-ai-oh-story/story-setup",
+      "zenstory-ai-oh-story/story-short-analyze",
+      "zenstory-ai-oh-story/story-short-scan",
+      "zenstory-ai-oh-story/story-short-write"
     ],
     "removed": [
-      "opensite-ai-opensite-skills/aws-messaging-and-streaming"
+      "cyijun-agent-smith/agent-smith",
+      "github-awesome-copilot/agent-supply-chain",
+      "jaypokale-chisle/chisle",
+      "jaypokale-chisle/chisle-audit",
+      "jaypokale-chisle/chisle-help",
+      "jaypokale-chisle/chisle-review",
+      "zenstory-ai-oh-story-claudecode/browser-cdp",
+      "zenstory-ai-oh-story-claudecode/story",
+      "zenstory-ai-oh-story-claudecode/story-cover",
+      "zenstory-ai-oh-story-claudecode/story-deslop",
+      "zenstory-ai-oh-story-claudecode/story-import",
+      "zenstory-ai-oh-story-claudecode/story-long-analyze",
+      "zenstory-ai-oh-story-claudecode/story-long-scan",
+      "zenstory-ai-oh-story-claudecode/story-long-write",
+      "zenstory-ai-oh-story-claudecode/story-publish",
+      "zenstory-ai-oh-story-claudecode/story-review",
+      "zenstory-ai-oh-story-claudecode/story-setup",
+      "zenstory-ai-oh-story-claudecode/story-short-analyze",
+      "zenstory-ai-oh-story-claudecode/story-short-scan",
+      "zenstory-ai-oh-story-claudecode/story-short-write"
     ],
     "changed": [
-      "addyosmani-agent-skills/ci-cd-and-automation",
-      "addyosmani-agent-skills/constraint-driven-development",
-      "addyosmani-agent-skills/deprecation-and-migration",
-      "addyosmani-agent-skills/frontend-ui-engineering",
-      "blader-humanizer/humanizer",
-      "career-ops-hq-career-ops/career-ops",
-      "garrytan-gstack/captain",
-      "garrytan-gstack/careful",
-      "garrytan-gstack/gstack",
+      "alibaba-open-code-review/open-code-review",
+      "cherryhq-cherry-studio/prepare-release",
+      "garrytan-gstack/codex",
+      "heygen-com-hyperframes/agent-wrapped",
+      "heygen-com-hyperframes/figma",
+      "heygen-com-hyperframes/hyperframes-cli",
+      "heygen-com-hyperframes/hyperframes-registry",
+      "heygen-com-hyperframes/media-use",
+      "heygen-com-hyperframes/remotion-to-hyperframes",
+      "heygen-com-hyperframes/reverse-any-video",
+      "heygen-com-hyperframes/slideshow",
+      "heygen-com-hyperframes/style-sampling",
+      "knowifylab-understand-anything/understand",
+      "knowifylab-understand-anything/understand-domain",
       "morluto-rea/reverse-engineer-anything",
-      "santifer-career-ops/career-ops"
+      "vercel-labs-agent-browser/agent-browser",
+      "vercel-labs-skills/find-skills",
+      "zenstory-ai-drama-skills/short-drama",
+      "zenstory-ai-drama-skills/short-drama-video-prompts"
     ]
   },
   "sources": [
     {
       "source": "agentskills",
       "candidates": 100,
-      "fetchedAt": "2026-12-20T10:14:38.745Z"
+      "fetchedAt": "2026-12-21T11:57:51.654Z"
     },
     {
       "source": "github:agent-skills",
       "candidates": 524,
-      "fetchedAt": "2026-12-20T10:14:38.745Z"
+      "fetchedAt": "2026-12-21T11:57:51.654Z"
     },
     {
       "source": "github:ai-agent-skills",
       "candidates": 340,
-      "fetchedAt": "2026-12-20T10:14:38.745Z"
+      "fetchedAt": "2026-12-21T11:57:51.654Z"
     },
     {
       "source": "github:claude-code-skills",
-      "candidates": 430,
-      "fetchedAt": "2026-12-20T10:14:38.745Z"
+      "candidates": 446,
+      "fetchedAt": "2026-12-21T11:57:51.654Z"
     },
     {
       "source": "github:claude-skills",
       "candidates": 428,
-      "fetchedAt": "2026-12-20T10:14:38.745Z"
+      "fetchedAt": "2026-12-21T11:57:51.654Z"
     },
     {
       "source": "github:opencode-skills",
       "candidates": 362,
-      "fetchedAt": "2026-12-20T10:14:38.745Z"
+      "fetchedAt": "2026-12-21T11:57:51.654Z"
     },
     {
       "source": "seeds",
       "candidates": 866,
-      "fetchedAt": "2026-12-20T10:14:38.745Z",
+      "fetchedAt": "2026-12-21T11:57:51.654Z",
       "warnings": [
         "PleasePrompto/notebooklm-skill: archived"
       ]
@@ -69,7 +129,25 @@
     "source seeds: PleasePrompto/notebooklm-skill: archived"
   ],
   "reviewQueue": [
-    "citrolabs-ego-lite/ego-lite-simplify",
-    "citrolabs-ego-lite/ego-browser"
+    "zenstory-ai-oh-story/story",
+    "zenstory-ai-oh-story/story-cover",
+    "zenstory-ai-oh-story/story-import",
+    "zenstory-ai-oh-story/story-long-scan",
+    "zenstory-ai-oh-story/story-short-scan",
+    "rohitg00-awesome-claude-code-toolkit/accessibility-wcag",
+    "rohitg00-awesome-claude-code-toolkit/agentkit-seo",
+    "rohitg00-awesome-claude-code-toolkit/api-design-patterns",
+    "rohitg00-awesome-claude-code-toolkit/data-engineering",
+    "rohitg00-awesome-claude-code-toolkit/database-optimization",
+    "rohitg00-awesome-claude-code-toolkit/deep-dive",
+    "rohitg00-awesome-claude-code-toolkit/golang-idioms",
+    "rohitg00-awesome-claude-code-toolkit/graphql-design",
+    "rohitg00-awesome-claude-code-toolkit/kubernetes-operations",
+    "rohitg00-awesome-claude-code-toolkit/llm-integration",
+    "zenstory-ai-oh-story/story-deslop",
+    "zenstory-ai-oh-story/story-short-analyze",
+    "rohitg00-awesome-claude-code-toolkit/aws-cloud-patterns",
+    "rohitg00-awesome-claude-code-toolkit/continuous-learning",
+    "rohitg00-awesome-claude-code-toolkit/docker-best-practices"
   ]
 }
