@@ -1,146 +1,146 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-25T11:38:20.597Z",
+  "generatedAt": "2026-12-26T11:04:03.226Z",
   "topVelocity": [
     {
       "id": "stablyai-orca/jira-tickets",
       "repo": "stablyai/orca",
-      "stars": 212528,
-      "delta7d": 19105,
-      "delta30d": 76957
+      "stars": 214320,
+      "delta7d": 18916,
+      "delta30d": 76894
     },
     {
       "id": "morluto-rea/rea-bug-fix",
       "repo": "morluto/rea",
-      "stars": 510360,
-      "delta7d": 6913,
-      "delta30d": 33768
+      "stars": 511196,
+      "delta7d": 6870,
+      "delta30d": 33210
     },
     {
       "id": "nextlevelbuilder-ui-ux-pro-max-skill/banner-design",
       "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
-      "stars": 171052,
-      "delta7d": 5880,
-      "delta30d": 17425
+      "stars": 172274,
+      "delta7d": 6789,
+      "delta30d": 18234
     },
     {
       "id": "mattpocock-skills/scaffold-exercises",
       "repo": "mattpocock/skills",
-      "stars": 357225,
-      "delta7d": 5836,
-      "delta30d": 25299
-    },
-    {
-      "id": "dietrichgebert-ponytail/ponytail-task-to-pr",
-      "repo": "DietrichGebert/ponytail",
-      "stars": 219518,
-      "delta7d": 3791,
-      "delta30d": 21653
+      "stars": 357766,
+      "delta7d": 5297,
+      "delta30d": 25120
     },
     {
       "id": "heygen-com-hyperframes/style-sampling",
       "repo": "heygen-com/hyperframes",
-      "stars": 113627,
-      "delta7d": 3776,
-      "delta30d": 24280
+      "stars": 114114,
+      "delta7d": 3790,
+      "delta30d": 24170
     },
     {
-      "id": "obra-superpowers/receiving-code-review",
-      "repo": "obra/superpowers",
-      "stars": 343511,
-      "delta7d": 3427,
-      "delta30d": 17857
+      "id": "dietrichgebert-ponytail/ponytail-task-to-pr",
+      "repo": "DietrichGebert/ponytail",
+      "stars": 219885,
+      "delta7d": 3632,
+      "delta30d": 21376
     },
     {
       "id": "sickn33-antigravity-awesome-skills/agent-evaluation-reporting",
       "repo": "sickn33/antigravity-awesome-skills",
-      "stars": 55000,
-      "delta7d": 3297,
-      "delta30d": 4756
+      "stars": 55125,
+      "delta7d": 3345,
+      "delta30d": 0
     },
     {
       "id": "sickn33-agentic-awesome-skills/agent-evaluation-reporting",
       "repo": "sickn33/agentic-awesome-skills",
-      "stars": 54999,
-      "delta7d": 3296,
-      "delta30d": 4755
+      "stars": 55124,
+      "delta7d": 3344,
+      "delta30d": 4818
     },
     {
-      "id": "anthropics-skills/slack-gif-creator",
-      "repo": "anthropics/skills",
-      "stars": 212126,
-      "delta7d": 2883,
-      "delta30d": 12372
+      "id": "obra-superpowers/receiving-code-review",
+      "repo": "obra/superpowers",
+      "stars": 343894,
+      "delta7d": 3257,
+      "delta30d": 17576
     },
     {
       "id": "pbakaus-impeccable/impeccable",
       "repo": "pbakaus/impeccable",
-      "stars": 130780,
-      "delta7d": 2848,
-      "delta30d": 14733
+      "stars": 131053,
+      "delta7d": 2771,
+      "delta30d": 14398
     },
     {
-      "id": "shanraisshan-claude-code-best-practice/presentation-structure",
-      "repo": "shanraisshan/claude-code-best-practice",
-      "stars": 75798,
-      "delta7d": 2776,
-      "delta30d": 6425
+      "id": "anthropics-skills/slack-gif-creator",
+      "repo": "anthropics/skills",
+      "stars": 212366,
+      "delta7d": 2707,
+      "delta30d": 12055
     },
     {
       "id": "leonxlnx-taste-skill/taste-copywriting",
       "repo": "Leonxlnx/taste-skill",
-      "stars": 133427,
-      "delta7d": 2726,
+      "stars": 133715,
+      "delta7d": 2559,
       "delta30d": 0
     },
     {
       "id": "blader-humanizer/humanizer",
       "repo": "blader/humanizer",
-      "stars": 84317,
-      "delta7d": 2323,
+      "stars": 84547,
+      "delta7d": 2229,
       "delta30d": 0
+    },
+    {
+      "id": "shanraisshan-claude-code-best-practice/presentation-structure",
+      "repo": "shanraisshan/claude-code-best-practice",
+      "stars": 76003,
+      "delta7d": 2109,
+      "delta30d": 6602
     },
     {
       "id": "deadinternetstudios-100x-engineer-skill/100x-setup",
       "repo": "DeadInternetStudios/100x-engineer-skill",
-      "stars": 9789,
-      "delta7d": 2034,
+      "stars": 9986,
+      "delta7d": 2041,
       "delta30d": 0
     },
     {
       "id": "tt-a1i-archify/simplify-codebase",
       "repo": "tt-a1i/archify",
-      "stars": 113998,
-      "delta7d": 1977,
-      "delta30d": 14586
-    },
-    {
-      "id": "emilkowalski-skills/animation-vocabulary",
-      "repo": "emilkowalski/skills",
-      "stars": 68060,
-      "delta7d": 1566,
-      "delta30d": 8837
-    },
-    {
-      "id": "elementalsouls-claude-bughunter/exploit-completion",
-      "repo": "elementalsouls/Claude-BugHunter",
-      "stars": 40837,
-      "delta7d": 1503,
-      "delta30d": 19972
-    },
-    {
-      "id": "paperclipai-paperclip/doc-maintenance",
-      "repo": "paperclipai/paperclip",
-      "stars": 124279,
-      "delta7d": 1486,
-      "delta30d": 7679
+      "stars": 114224,
+      "delta7d": 1986,
+      "delta30d": 14418
     },
     {
       "id": "alibaba-open-code-review/open-code-review-delegate",
       "repo": "alibaba/open-code-review",
-      "stars": 61069,
-      "delta7d": 1454,
-      "delta30d": 5104
+      "stars": 61476,
+      "delta7d": 1822,
+      "delta30d": 5215
+    },
+    {
+      "id": "emilkowalski-skills/animation-vocabulary",
+      "repo": "emilkowalski/skills",
+      "stars": 68285,
+      "delta7d": 1569,
+      "delta30d": 8838
+    },
+    {
+      "id": "paperclipai-paperclip/doc-maintenance",
+      "repo": "paperclipai/paperclip",
+      "stars": 124485,
+      "delta7d": 1481,
+      "delta30d": 7544
+    },
+    {
+      "id": "elementalsouls-claude-bughunter/exploit-completion",
+      "repo": "elementalsouls/Claude-BugHunter",
+      "stars": 40993,
+      "delta7d": 1425,
+      "delta30d": 18569
     }
   ],
   "newThisMonth": []
